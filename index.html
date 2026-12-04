@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>The Seafarers' Charity: grant report</title>
+<style>
+  :root { --navy:#1F3864; --ink:#1d2433; --muted:#5b6475; --line:#d6dbe4; --bg:#f6f7fa; --card:#fff; --err:#b3261e; --ok:#1e6b3a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.5 Arial, Helvetica, sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:var(--navy); color:#fff; padding:18px 16px; }
+  header h1 { margin:0; font-size:20px; } header p { margin:4px 0 0; opacity:.85; font-size:14px; }
+  main { max-width:820px; margin:0 auto; padding:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:18px; margin:0 0 14px; }
+  .intro { white-space:pre-wrap; font-size:14px; color:var(--muted); }
+  h2 { color:var(--navy); font-size:18px; margin:0 0 8px; }
+  h3 { color:var(--navy); font-size:16px; margin:22px 0 4px; border-top:1px solid var(--line); padding-top:14px; }
+  .q { margin:16px 0; } .q label.t { display:block; font-weight:bold; }
+  .q .help { color:var(--muted); font-size:13px; margin:2px 0 6px; }
+  .req { color:var(--err); }
+  input[type=text], input[type=date], textarea { width:100%; padding:9px; border:1px solid #b9c0cc; border-radius:6px; font:inherit; }
+  textarea { min-height:96px; resize:vertical; }
+  .opts label { margin-right:18px; }
+  button { background:var(--navy); color:#fff; border:0; border-radius:6px; padding:11px 20px; font:inherit; cursor:pointer; }
+  button[disabled] { opacity:.6; cursor:wait; }
+  .msg { padding:12px; border-radius:6px; margin:10px 0; } .msg.err { background:#fdecea; color:var(--err); } .msg.ok { background:#e8f5ec; color:var(--ok); }
+  .saved { color:var(--muted); font-size:13px; margin-left:10px; }
+  .hp { position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden; }
+</style>
+</head>
+<body>
+<header>
+  <h1>The Seafarers' Charity</h1>
+  <p>Grant monitoring: endline report</p>
+</header>
+<main>
+  <div id="status" class="card">Loading your questions…</div>
+  <form id="form" hidden novalidate>
+    <div class="card" id="questions"></div>
+    <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" id="website" tabindex="-1" autocomplete="off"></label></div>
+    <div class="card">
+      <button type="submit" id="send">Send report</button><span class="saved" id="saved"></span>
+      <div id="result"></div>
+      <p class="help" style="font-size:13px;color:#5b6475">Your answers are saved on this device as you type, so you can close the page and come back using the same link. Please do not include names or personal details of the people you support.</p>
+    </div>
+  </form>
+</main>
+<script>
+// When this page is hosted on GitHub Pages, put the web app link here (Deploy > Web app URL, ending /exec).
+var API_URL = 'https://script.google.com/macros/s/AKfycbzVqm24DvGTZIyAo3l9GB0YlzUahwaS0SkFSmYtXrFXP34gH2LFGpnCSwmrGVUddchMEg/exec';
+
+var onAppsScript = typeof google !== 'undefined' && google.script && google.script.run;
+var params = {}, data = null, draftKey = '';
+
+function el(tag, attrs, text) {
+  var e = document.createElement(tag);
+  for (var k in (attrs || {})) e.setAttribute(k, attrs[k]);
+  if (text != null) e.textContent = text;          // textContent only: nothing from the server is treated as HTML
+  return e;
+}
+function show(msg, cls) { var s = document.getElementById('status'); s.hidden = false; s.className = 'card'; s.textContent = ''; var m = el('div', { 'class': 'msg ' + (cls || '') }, msg); s.appendChild(m); }
+
+function readHash(h) {
+  var out = {};
+  String(h || '').replace(/^#/, '').split('&').forEach(function (p) { var i = p.indexOf('='); if (i > 0) out[decodeURIComponent(p.slice(0, i))] = decodeURIComponent(p.slice(i + 1)); });
+  return out;
+}
+
+function api(kind, payload, cb) {
+  if (onAppsScript) {
+    var r = google.script.run.withSuccessHandler(cb).withFailureHandler(function () { cb({ ok: false, error: 'Could not reach the server. Please try again.' }); });
+    if (kind === 'questions') r.apiQuestions(payload.g, payload.k); else r.apiSubmit(payload);
+    return;
+  }
+  var req = kind === 'questions'
+    ? fetch(API_URL + '?api=questions&g=' + encodeURIComponent(payload.g) + '&k=' + encodeURIComponent(payload.k), { referrerPolicy: 'no-referrer' })
+    : fetch(API_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload), referrerPolicy: 'no-referrer' });
+  req.then(function (r) { return r.json(); }).then(cb).catch(function () { cb({ ok: false, error: 'Could not reach the server. Please check your connection and try again; your answers are kept on this device.' }); });
+}
+
+function start(hash) {
+  params = readHash(hash);
+  if (!params.g || !params.k) { show('Please open this page using the personal link the Impact team sent you.', 'err'); return; }
+  draftKey = 'tsc-draft-' + params.g;
+  api('questions', { g: params.g, k: params.k }, render);
+}
+
+function render(res) {
+  if (!res || !res.ok) { show((res && res.error) || 'Something went wrong.', 'err'); return; }
+  data = res;
+  document.getElementById('status').hidden = true;
+  var box = document.getElementById('questions');
+  var draft = {}; try { draft = JSON.parse(localStorage.getItem(draftKey) || '{}'); } catch (e) {}
+  res.items.forEach(function (it) {
+    if (it.type === 'GRANT_PAGE') { box.appendChild(el('h2', null, it.title)); box.appendChild(el('div', { 'class': 'intro' }, it.help)); return; }
+    if (it.type === 'SECTION' || it.type === 'PAGE') { box.appendChild(el('h3', null, it.title)); if (it.help) box.appendChild(el('div', { 'class': 'help' }, it.help)); return; }
+    var q = el('div', { 'class': 'q' }), id = 'f_' + it.id;
+    var lab = el('label', { 'class': 't', 'for': id }, it.title);
+    if (it.required) lab.appendChild(el('span', { 'class': 'req' }, ' *'));
+    q.appendChild(lab);
+    if (it.help) q.appendChild(el('div', { 'class': 'help' }, it.help));
+    var v = draft[it.id] || '', input;
+    if (it.type === 'PARAGRAPH') { input = el('textarea', { id: id, name: it.id, maxlength: '10000' }); input.value = v; }
+    else if (it.type === 'TEXT') { input = el('input', { type: 'text', id: id, name: it.id, maxlength: '2000' }); input.value = v; }
+    else if (it.type === 'DATE') { input = el('input', { type: 'date', id: id, name: it.id }); input.value = v; }
+    else if (it.type === 'YESNO') {
+      input = el('div', { 'class': 'opts' });
+      ['Yes', 'No'].forEach(function (o) { var l = el('label'); var r = el('input', { type: 'radio', name: it.id, value: o }); if (v === o) r.checked = true; l.appendChild(r); l.appendChild(document.createTextNode(' ' + o)); input.appendChild(l); });
+    } else if (it.type === 'CONFIRM') {
+      input = el('label'); var c = el('input', { type: 'checkbox', id: id, name: it.id, value: 'Yes, confirmed' }); if (v) c.checked = true;
+      input.appendChild(c); input.appendChild(document.createTextNode(' Yes, confirmed'));
+    } else return;
+    q.appendChild(input); box.appendChild(q);
+  });
+  var form = document.getElementById('form');
+  form.hidden = false;
+  form.addEventListener('input', saveDraft);
+  form.addEventListener('change', saveDraft);
+  form.addEventListener('submit', send);
+}
+
+function collect() {
+  var out = {};
+  data.items.forEach(function (it) {
+    var els = document.getElementsByName(it.id);
+    if (!els.length) return;
+    if (it.type === 'YESNO') { for (var i = 0; i < els.length; i++) if (els[i].checked) out[it.id] = els[i].value; }
+    else if (it.type === 'CONFIRM') { if (els[0].checked) out[it.id] = els[0].value; }
+    else if (els[0].value.trim()) out[it.id] = els[0].value;
+  });
+  return out;
+}
+
+var saveTimer;
+function saveDraft() {
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(function () { try { localStorage.setItem(draftKey, JSON.stringify(collect())); document.getElementById('saved').textContent = 'Saved on this device'; } catch (e) {} }, 400);
+}
+
+function send(ev) {
+  ev.preventDefault();
+  var answers = collect(), missing = data.items.filter(function (it) { return it.required && !answers[it.id]; });
+  var result = document.getElementById('result'); result.textContent = '';
+  if (missing.length) { result.appendChild(el('div', { 'class': 'msg err' }, 'Please complete: ' + missing.map(function (m) { return m.title; }).join('; '))); return; }
+  var btn = document.getElementById('send'); btn.disabled = true; btn.textContent = 'Sending…';
+  api('submit', { g: params.g, k: params.k, answers: answers, website: document.getElementById('website').value }, function (res) {
+    btn.disabled = false; btn.textContent = 'Send report';
+    if (res && res.ok) {
+      try { localStorage.removeItem(draftKey); } catch (e) {}
+      result.appendChild(el('div', { 'class': 'msg ok' }, 'Thank you. Your report has reached the Impact team at The Seafarers\' Charity' + (res.id ? ' (reference ' + res.id + ')' : '') + '. If you need to send files, please email them quoting your grant number.'));
+    } else {
+      result.appendChild(el('div', { 'class': 'msg err' }, (res && res.error) || 'The report was not sent. Your answers are kept on this device; please try again.'));
+    }
+  });
+}
+
+if (onAppsScript) google.script.url.getLocation(function (loc) { start(loc.hash); });
+else start(location.hash);
+</script>
+</body>
+</html>
