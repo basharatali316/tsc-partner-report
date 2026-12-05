@@ -1,0 +1,616 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Folder><name>gb_known_occurrences</name>
+  <Placemark id="gb_known_occurrences.1">
+	<name>GB-OCC-001 Gafinis ruby mine</name>
+	<description>Gems: ruby; spinel, pargasite in marble
+Model: marble-hosted ruby/spinel
+Positional grade: A (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: active (artisanal, local operators, per 2010)
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: </description>
+      <Point><coordinates>74.625556,36.337222</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.2">
+	<name>GB-OCC-002 Dongat ruby mine (Ganesh area)</name>
+	<description>Gems: ruby; spinel
+Model: marble-hosted ruby/spinel
+Positional grade: B (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: historical PMDC (1972-79)/GEMCP (1979-94) underground mine; locals; GSP 2006 map: Ganesh ruby &quot;mining abandoned&quot;
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Shah S.H., Khan N.A., Latif M. et al. (compilers) (2006) Mineral Map of the Northern Areas, Pakistan, 2006. GSP Mine
+QA: </description>
+      <Point><coordinates>74.702778,36.310278</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.3">
+	<name>GB-OCC-003 Halden Garetus ruby mines</name>
+	<description>Gems: ruby
+Model: marble-hosted ruby/spinel
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: historical/active underground workings (2010)
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: </description>
+      <Point><coordinates>74.6683879,36.3131445</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.4">
+	<name>GB-OCC-004 Dooikar ruby mine</name>
+	<description>Gems: ruby; spinel, pargasite
+Model: marble-hosted ruby/spinel
+Positional grade: B (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: open-cut mine (status 2010 not stated)
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: </description>
+      <Point><coordinates>74.688611,36.320833</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.5">
+	<name>GB-OCC-005 Saitkutsbul ruby mine, Hasanabad Nala</name>
+	<description>Gems: ruby; light pink spinel
+Model: marble-hosted ruby/spinel
+Positional grade: A (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: prospect (Hunza Mining Corp. trenching, 1972); open-cut ruby mine (2010)
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Alam G.S. &amp; Cheema M.R. (1974) Hunza Spinal (Ruby Spinal) Deposits, Hunza State, Gilgit Agency, Pakistan. Geological
+QA: </description>
+      <Point><coordinates>74.573056,36.329167</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.6">
+	<name>GB-OCC-006 Bajoring spinel/ruby prospect</name>
+	<description>Gems: spinel (dark red); ruby (listed as ruby deposit in GSP 2010)
+Model: marble-hosted ruby/spinel
+Positional grade: B (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: prospect (Hunza Mining Corp.); recommended for production by foreign experts (reported 1972)
+Source: Alam G.S. &amp; Cheema M.R. (1974) Hunza Spinal (Ruby Spinal) Deposits, Hunza State, Gilgit Agency, Pakistan. Geological Survey of Pakistan Information Release No. 77 (coordinate table p.10). https://gsp.gov.pk/wp-content/uploads/2026/02/Hunza-Spinal-Ruby-Spinal-deposits-Hunza-state-Gilgit-Agency-Pakist
+QA: </description>
+      <Point><coordinates>74.583333,36.316667</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.7">
+	<name>GB-OCC-007 Aliabad spinel-pargasite mine / Aliabad </name>
+	<description>Gems: spinel, pargasite, ruby
+Model: marble-hosted ruby/spinel
+Positional grade: A (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: mine; GSP 2006 map: ruby &quot;mining by locals&quot;; Gübelin 1982: outcrop above talus slope near Aliabad exploited
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Alam G.S. &amp; Cheema M.R. (1974) Hunza Spinal (Ruby Spinal) Deposits, Hunza State, Gilgit Agency, Pakistan. Geological
+QA: </description>
+      <Point><coordinates>74.653333,36.317222</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.8">
+	<name>GB-OCC-008 Murang and Dagan Das prospects (Altit)</name>
+	<description>Gems: spinel (red, light pink)
+Model: marble-hosted ruby/spinel
+Positional grade: B (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: prospect (Hunza Mining Corp. exploration, pre-1972); recommended for production (Altit)
+Source: Alam G.S. &amp; Cheema M.R. (1974) Hunza Spinal (Ruby Spinal) Deposits, Hunza State, Gilgit Agency, Pakistan. Geological Survey of Pakistan Information Release No. 77 (coordinate table p.10). https://gsp.gov.pk/wp-content/uploads/2026/02/Hunza-Spinal-Ruby-Spinal-deposits-Hunza-state-Gilgit-Agency-Pakist
+QA: </description>
+      <Point><coordinates>74.683333,36.333333</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.9">
+	<name>GB-OCC-009 Muhammadabad spinel occurrence (Deyitas </name>
+	<description>Gems: spinel (dull red, bluish grey)
+Model: marble-hosted ruby/spinel
+Positional grade: B (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: first local discovery 1960s; WPIDC 10-ft drift (1971) found no good crystals; reported
+Source: Alam G.S. &amp; Cheema M.R. (1974) Hunza Spinal (Ruby Spinal) Deposits, Hunza State, Gilgit Agency, Pakistan. Geological Survey of Pakistan Information Release No. 77 (coordinate table p.10). https://gsp.gov.pk/wp-content/uploads/2026/02/Hunza-Spinal-Ruby-Spinal-deposits-Hunza-state-Gilgit-Agency-Pakist
+QA: Source prints 39°19'N (misprint, outside GB); corrected to 36°19'N per Hunza context.</description>
+      <Point><coordinates>74.75,36.316667</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.10">
+	<name>GB-OCC-010 Dorkahn ruby mine</name>
+	<description>Gems: ruby; blue sapphire (JMAR 2022 photo)
+Model: marble-hosted ruby/spinel
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: historical (one of the oldest; 110 kg = 0.55 Mct from 18,000 m3)
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Alam M., Bano Y., Rasheed A., Ali S., Lateef A. (2022) A preliminary investigation of gemstones, mines, miners and p
+QA: </description>
+      <Point><coordinates>74.6300348,36.314057</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.11">
+	<name>GB-OCC-011 Hasanabad mines (general)</name>
+	<description>Gems: ruby; blue sapphire
+Model: marble-hosted ruby/spinel
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: mines (JMAR 2022); specimen locality (Blauwet)
+Source: Alam M., Bano Y., Rasheed A., Ali S., Lateef A. (2022) A preliminary investigation of gemstones, mines, miners and problems in Gilgit-Baltistan, Pakistan. J. Mountain Area Research 7:37-43. doi:10.53874/jmar.v7i0.93 https://journal.kiu.edu.pk/index.php/JMAR/article/download/93/50 || Khan &amp; Kausar (2
+QA: Shares position with 3.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>74.5988253,36.2961309</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.12">
+	<name>GB-OCC-012 Fooliskahn</name>
+	<description>Gems: blue spinel with ruby
+Model: marble-hosted ruby/spinel
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: reported mining area
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: Shares position with 3.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>74.5988253,36.2961309</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.13">
+	<name>GB-OCC-013 Ahmadabad ruby deposit</name>
+	<description>Gems: ruby
+Model: marble-hosted ruby/spinel
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: listed ruby deposit (2010)
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: Analyst override.</description>
+      <Point><coordinates>74.7328,36.3055</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.14">
+	<name>GB-OCC-016 Shispar glacier snout outcrop</name>
+	<description>Gems: ruby, spinel
+Model: marble-hosted ruby/spinel
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: exploited outcrop (1982)
+Source: Gübelin E.J. (1982) Gemstones of Pakistan: emerald, ruby, and spinel. Gems &amp; Gemology 18(3):123-139. doi:10.5741/GEMS.18.3.123 https://www.gia.edu/doc/Fall-1982-Gems-Gemology-Pakistan-Emerald-Ruby-Spinel.pdf
+QA: Shares position with 3.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>74.5988253,36.2961309</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.15">
+	<name>GB-OCC-017 Karimabad bridge outcrops</name>
+	<description>Gems: ruby, spinel
+Model: marble-hosted ruby/spinel
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: exploited outcrops (1982)
+Source: Gübelin E.J. (1982) Gemstones of Pakistan: emerald, ruby, and spinel. Gems &amp; Gemology 18(3):123-139. doi:10.5741/GEMS.18.3.123 https://www.gia.edu/doc/Fall-1982-Gems-Gemology-Pakistan-Emerald-Ruby-Spinel.pdf
+QA: Shares position with 1.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>74.6593357,36.3270559</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.16">
+	<name>GB-OCC-018 Hunza-Nagar ruby belt (regional)</name>
+	<description>Gems: ruby, pink/blue/violet sapphire, spinel (red, plum, blue), pargasite
+Model: marble-hosted ruby/spinel
+Positional grade: D (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: historical state mining (PMDC 1972-79, GEMCP 1979-94: ~0.1 Mct) + artisanal; active
+Source: Gübelin E.J. (1982) Gemstones of Pakistan: emerald, ruby, and spinel. Gems &amp; Gemology 18(3):123-139. doi:10.5741/GEMS.18.3.123 https://www.gia.edu/doc/Fall-1982-Gems-Gemology-Pakistan-Emerald-Ruby-Spinel.pdf || Okrusch M., Bunch T.E. &amp; Bank H. (1976) Paragenesis and petrogenesis of a corundum-bearin
+QA: Regional/valley-level statement only. Shares position with 1.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>74.6593357,36.3270559</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.17">
+	<name>GB-OCC-019 Ishkoman valley (western end of ruby-mar</name>
+	<description>Gems: ruby potential (marble belt)
+Model: marble-hosted ruby/spinel
+Positional grade: D (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: reported only (belt extension; no named occurrence found)
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || GSP (n.d., compiled Haider N., Ahmed A., Bibi N., Haider R.) Hunza Ruby, Gilgit-Baltistan (ruby potential map, prepa
+QA: Regional/valley-level statement only.</description>
+      <Point><coordinates>74.0331437,36.6787924</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.18">
+	<name>GB-OCC-020 Astore ruby / pink sapphire</name>
+	<description>Gems: ruby, pink sapphire
+Model: marble-hosted ruby/spinel
+Positional grade: D (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: reported only
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: Regional/valley-level statement only.</description>
+      <Point><coordinates>74.8569804,35.3566152</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.19">
+	<name>GB-OCC-021 Strakin, Rondu (ruby in marble)</name>
+	<description>Gems: ruby
+Model: marble-hosted ruby/spinel
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: reported only (1956 letter / 1969 directory)
+Source: Malkani M.S. (2020) Mineral resources of Gilgit Baltistan and Azad Kashmir, Pakistan: an update. Open J. Geology 10:661-702. doi:10.4236/ojg.2020.106030 https://www.scirp.org/journal/PaperDownload.aspx?paperID=101126
+QA: Unverified (compilation-only or unresolved names).</description>
+      <Point><coordinates>75.2055771,35.5894694</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.20">
+	<name>GB-OCC-022 &quot;Bashe-Highar&quot; / Bash-Shigar (ruby in ma</name>
+	<description>Gems: ruby; garnet
+Model: marble-hosted ruby/spinel
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: reported only
+Source: Malkani M.S. (2020) Mineral resources of Gilgit Baltistan and Azad Kashmir, Pakistan: an update. Open J. Geology 10:661-702. doi:10.4236/ojg.2020.106030 https://www.scirp.org/journal/PaperDownload.aspx?paperID=101126
+QA: Unverified (compilation-only or unresolved names). Shares position with 1.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>75.6831923,35.4639544</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.21">
+	<name>GB-OCC-023 Chumar Bakhoor mines</name>
+	<description>Gems: aquamarine, topaz, tourmaline, fluorite (pink/green), apatite, albite, microcline, axinite, &quot;morganite&quot; (miners)
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: active (~200 mines, 4000 miners incl. Hoper - JMAR 2022); operated ~40 yrs (Behnke 2025)
+Source: Hussain A., Shah M.T., Arif M., Agheem M.H. et al. (2021) Chemical composition of gemstones and characterization of their host pegmatites and country rocks from Chumar Bakhoor, Gilgit-Baltistan, Pakistan. Arabian J. Geosci. 14:1303. doi:10.1007/s12517-021-07682-3 (metadata/secondary summaries only) 
+QA: </description>
+      <Point><coordinates>74.676944,36.225833</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.22">
+	<name>GB-OCC-024 Fiqhar</name>
+	<description>Gems: aquamarine, apatite
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Blauwet D., Smith B. &amp;
+QA: </description>
+      <Point><coordinates>74.6166723,36.3059806</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.23">
+	<name>GB-OCC-025 Hispar</name>
+	<description>Gems: aquamarine, green beryl, topaz
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Blauwet D., Smith B. &amp;
+QA: </description>
+      <Point><coordinates>74.95,36.166667</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.24">
+	<name>GB-OCC-026 Hopar</name>
+	<description>Gems: green beryl
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality; Hoper counted with Chumar Bakhoor mines (JMAR 2022)
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Alam M., Bano Y., Rash
+QA: </description>
+      <Point><coordinates>74.7465891,36.1600452</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.25">
+	<name>GB-OCC-027 Muchara Nala</name>
+	<description>Gems: aquamarine (tabular), apatite, schorl
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Blauwet D., Smith B. &amp;
+QA: Shares position with 3.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>74.5988253,36.2961309</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.26">
+	<name>GB-OCC-028 Hunza valley aquamarine (unspecified)</name>
+	<description>Gems: aquamarine, beryl, garnet
+Model: LCT/miarolitic pegmatite
+Positional grade: D (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: mined (trade report)
+Source: Hu Y. &amp; Lu R. (2018) Aquamarine from Pakistan. Gems &amp; Gemology 54(1) Gem News International. https://www.gia.edu/articles/spring-2018-gemnews-aquamarine-from-pakistan || Alam M., Bano Y., Rasheed A., Ali S., Lateef A. (2022) A preliminary investigation of gemstones, mines, miners and problems in Gil
+QA: Regional/valley-level statement only.</description>
+      <Point><coordinates>74.6445039,36.3115647</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.27">
+	<name>GB-OCC-029 Hini and Pisan garnet</name>
+	<description>Gems: garnet (&quot;mostly small and fractured&quot;)
+Model: other/unknown
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: showing
+Source: Shah S.H., Khan N.A., Latif M. et al. (compilers) (2006) Mineral Map of the Northern Areas, Pakistan, 2006. GSP Mineral Map Series No. 5 (locality table, section C Precious and semi-precious stones). https://gsp.gov.pk/gb-map/mineral-map-of-gilgit-baltistan-2006/
+QA: </description>
+      <Point><coordinates>74.5177383,36.2500808</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.28">
+	<name>GB-OCC-030 Khaltaro emerald deposit (Rayjud)</name>
+	<description>Gems: emerald; aquamarine/pale blue and colourless beryl; tourmaline, fluorite
+Model: emerald: pegmatite/vein - mafic contact
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: prospect; GEMCP exploratory mining 1980s (~600 ct); not operating (2010); GSP 2006 &quot;small showing&quot;
+Source: Laurs B.M., Dilles J.H. &amp; Snee L.W. (1996) Emerald mineralization and metasomatism of amphibolite, Khaltaro granitic pegmatite-hydrothermal vein system, Haramosh Mountains, northern Pakistan. Canadian Mineralogist 34:1253-1286 (USGS abstract) https://pubs.usgs.gov/publication/70018270 || Khan T. &amp; K
+QA: </description>
+      <Point><coordinates>74.7410205,35.8390691</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.29">
+	<name>GB-OCC-031 Shengus pegmatites</name>
+	<description>Gems: aquamarine, topaz (water-clear), spessartine, tourmaline (green), moonstone, columbite, pollucite
+Model: LCT/miarolitic pegmatite
+Positional grade: B (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: historical GEMCP mining (0.16 Mct aquamarine 1981-88); GSP 2006 &quot;mining abandoned&quot;; locals
+Source: Peters J.J., Kazmi A.H. &amp; Obodda H.P. (1985) Gem pegmatites of the Shingus-Dusso area, Gilgit, Pakistan. Mineralogical Record 16(5):393-411 (not seen; cited by GSP 2010, Keller 1990, Malkani 2020) || Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special P
+QA: </description>
+      <Point><coordinates>74.801389,35.730556</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.30">
+	<name>GB-OCC-032 Bulochi pegmatites</name>
+	<description>Gems: aquamarine, topaz, tourmaline (green, red, tricolour), spodumene, &quot;morganite&quot;, moonstone, apatite, fluorite
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: active local mining (100 mines - JMAR 2022); GSP 2010: locals mining aquamarine
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas
+QA: </description>
+      <Point><coordinates>74.8501147,35.6867357</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.31">
+	<name>GB-OCC-033 Drot pegmatites</name>
+	<description>Gems: aquamarine, topaz, elbaite, spodumene, morganite, goshenite, garnet
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen/gem locality
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas
+QA: Shares position with 2.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>74.8227254,35.7214163</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.32">
+	<name>GB-OCC-034 Dache</name>
+	<description>Gems: aquamarine, garnet, topaz, albite
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen/gem locality
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas
+QA: </description>
+      <Point><coordinates>74.7001734,35.8432278</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.33">
+	<name>GB-OCC-035 Sabsar</name>
+	<description>Gems: aquamarine, topaz, bicolour tourmaline, orange garnet, apatite
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen/gem locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Blauwet D., Smith B. &amp;
+QA: Shares position with 2.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>74.8227254,35.7214163</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.34">
+	<name>GB-OCC-036 Chamachhu</name>
+	<description>Gems: aquamarine, garnet
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: Shares position with 2.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>74.8227254,35.7214163</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.35">
+	<name>GB-OCC-037 Iskere</name>
+	<description>Gems: aquamarine, topaz
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: economic aquamarine area (GSP 2010); reported
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Malkani M.S. (2020) Mineral resources of Gilgit Baltistan and Azad Kashmir, Pakistan: an update. Open J. Geology 10:
+QA: </description>
+      <Point><coordinates>74.814123,35.9095262</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.36">
+	<name>GB-OCC-038 Haramosh valley pegmatite field (incl. p</name>
+	<description>Gems: aquamarine, topaz, tourmaline (schorl, rubellite), garnet, fluorite, apatite, emerald (miners), &quot;morganite&quot;
+Model: emerald: pegmatite/vein - mafic contact
+Positional grade: D (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: active (~200-250 mines)
+Source: Qureshi J.A., Ali M., Hassan Z., Alam M., Niloofar M., Rahim S. (2020) Gemmological characteristics of gemstone varieties found in the pegmatite of Haramosh area, Gilgit-Baltistan. Int. J. Econ. Environ. Geol. 11(3):1-4. doi:10.46660/int.j.econ.environ.geol..v11i3.875 https://econ-environ-geol.org/i
+QA: Regional/valley-level statement only.</description>
+      <Point><coordinates>74.738158,35.852492</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.37">
+	<name>GB-OCC-039 Ishkapal valley</name>
+	<description>Gems: aquamarine, pink fluorite
+Model: LCT/miarolitic pegmatite
+Positional grade: D (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: Analyst override.</description>
+      <Point><coordinates>74.8892,35.8289</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.38">
+	<name>GB-OCC-040 Stak Nala - Kaska tourmaline mine</name>
+	<description>Gems: tourmaline (bi-/tricolour elbaite, pink, green), topaz, aquamarine, white beryl, fluorite
+Model: LCT/miarolitic pegmatite
+Positional grade: A (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: historical GEMCP underground mine 1980-1990 (~0.45 Mct tourmaline 1981-89); locals since
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Laurs B.M., Dilles J.H., Wairrach Y., Kausar A.B. &amp; Snee L.W. (1998) Geological setting and petrogenesis of symmetri
+QA: </description>
+      <Point><coordinates>75.0425,35.741944</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.39">
+	<name>GB-OCC-041 Stak Nala - Baho and Zaloowa pegmatites</name>
+	<description>Gems: tourmaline
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: historical GEMCP mining from 1980
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: </description>
+      <Point><coordinates>75.0447696,35.723891</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.40">
+	<name>GB-OCC-042 Stak Nala (general) / Stak village</name>
+	<description>Gems: tourmaline, topaz, aquamarine, garnet, morganite, fluorite
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: active local mining (200 mines - JMAR 2022; GSP 2006 &quot;mining by locals&quot;)
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Alam M., Bano Y., Rash
+QA: </description>
+      <Point><coordinates>75.066667,35.7</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.41">
+	<name>GB-OCC-043 Rondu</name>
+	<description>Gems: aquamarine, schorl
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality; 40 mines (JMAR 2022)
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Alam M., Bano Y., Rash
+QA: </description>
+      <Point><coordinates>75.25,35.583333</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.42">
+	<name>GB-OCC-044 Tormiq valley</name>
+	<description>Gems: topaz, yellow apatite, axinite, titanite
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Shah S.H., Khan N.A., 
+QA: </description>
+      <Point><coordinates>75.3328847,35.5919207</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.43">
+	<name>GB-OCC-045 Mir Malik gem mines</name>
+	<description>Gems: not specified
+Model: other/unknown
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: reported (20 mines)
+Source: Alam M., Bano Y., Rasheed A., Ali S., Lateef A. (2022) A preliminary investigation of gemstones, mines, miners and problems in Gilgit-Baltistan, Pakistan. J. Mountain Area Research 7:37-43. doi:10.53874/jmar.v7i0.93 https://journal.kiu.edu.pk/index.php/JMAR/article/download/93/50
+QA: </description>
+      <Point><coordinates>74.7129653,35.0315486</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.44">
+	<name>GB-OCC-046 Astor (pink tourmaline)</name>
+	<description>Gems: pink tourmaline, diopside
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: </description>
+      <Point><coordinates>74.85,35.366667</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.45">
+	<name>GB-OCC-047 Dassu pegmatites (Braldu)</name>
+	<description>Gems: aquamarine (classic, pre-1940), goshenite, morganite, topaz (brown), spessartine/almandine, schorl, rose quartz
+Model: LCT/miarolitic pegmatite
+Positional grade: B (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: active local mining (GSP 2006 aquamarine &amp; topaz &quot;mining by locals&quot;)
+Source: Peters J.J., Kazmi A.H. &amp; Obodda H.P. (1985) Gem pegmatites of the Shingus-Dusso area, Gilgit, Pakistan. Mineralogical Record 16(5):393-411 (not seen; cited by GSP 2010, Keller 1990, Malkani 2020) || Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special P
+QA: </description>
+      <Point><coordinates>75.484722,35.715278</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.46">
+	<name>GB-OCC-048 Teston</name>
+	<description>Gems: aquamarine, garnet, schorl
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: economic aquamarine area (GSP 2010)
+Source: Khan T. &amp; Kausar A.B. (2010) Gems and Gemmology in Pakistan. Geological Survey of Pakistan Special Publication, 231 p. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas
+QA: Shares position with 6.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>75.5202482,35.7182478</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.47">
+	<name>GB-OCC-049 Gone</name>
+	<description>Gems: aquamarine, topaz, schorl
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen/gem locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Malkani M.S. (2020) Mi
+QA: Shares position with 6.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>75.5202482,35.7182478</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.48">
+	<name>GB-OCC-050 Gyaiungu</name>
+	<description>Gems: topaz
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: Shares position with 6.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>75.5202482,35.7182478</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.49">
+	<name>GB-OCC-051 Apaligun</name>
+	<description>Gems: aquamarine, sherry/etched topaz, blue phenakite, apatite, fluorite
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Blauwet D., Smith B. &amp;
+QA: Shares position with 6.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>75.5202482,35.7182478</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.50">
+	<name>GB-OCC-052 Foljo</name>
+	<description>Gems: aquamarine, topaz
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: Shares position with 6.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>75.5202482,35.7182478</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.51">
+	<name>GB-OCC-057 Nyet and Nyet Bruk (Nyit Bruk-Bisil dist</name>
+	<description>Gems: aquamarine, topaz, schorl, fluorite (green), herderite, beryllonite; spodumene
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality; studied pegmatite field
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Agheem M.H., Shah M.T.
+QA: Shares position with 6.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>75.5202482,35.7182478</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.52">
+	<name>GB-OCC-058 Baha</name>
+	<description>Gems: aquamarine, topaz, fluorite
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen/gem locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Agheem M.H., Shah M.T.
+QA: Shares position with 6.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>75.5202482,35.7182478</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.53">
+	<name>GB-OCC-059 Haiderabad (Bungla Bridge)</name>
+	<description>Gems: topaz (probably from Mungo/Yuno)
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen trade label
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: </description>
+      <Point><coordinates>75.683333,35.75</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.54">
+	<name>GB-OCC-061 Mungo mines</name>
+	<description>Gems: topaz, aquamarine, apatite, fluorite
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: active mines
+Source: Agheem M.H., Shah M.T., Khan T., Ahmed I., Laghari A., Siddique I. (2011) X-ray diffraction studies of gemstones from Shigar Valley, Skardu, Gilgit-Baltistan. Sindh Univ. Res. J. (Sci. Ser.) 43(1):37-42. https://sujo.usindh.edu.pk/index.php/SURJ/article/download/5991/4074 || Khan &amp; Kausar (2010) GSP
+QA: Analyst override.</description>
+      <Point><coordinates>75.5277,35.6504</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.55">
+	<name>GB-OCC-063 Alchuri</name>
+	<description>Gems: apatite (yellow), zoisite (sold as &quot;tanzanite&quot;), axinite, titanite, epidote
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: active mines
+Source: Agheem M.H., Shah M.T., Khan T., Ahmed I., Laghari A., Siddique I. (2011) X-ray diffraction studies of gemstones from Shigar Valley, Skardu, Gilgit-Baltistan. Sindh Univ. Res. J. (Sci. Ser.) 43(1):37-42. https://sujo.usindh.edu.pk/index.php/SURJ/article/download/5991/4074 || Khan &amp; Kausar (2010) GSP
+QA: </description>
+      <Point><coordinates>75.65,35.533333</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.56">
+	<name>GB-OCC-065 Doko</name>
+	<description>Gems: aquamarine, schorl
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: </description>
+      <Point><coordinates>75.4,35.816667</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.57">
+	<name>GB-OCC-066 Basha valley pegmatites</name>
+	<description>Gems: aquamarine, apatite, schorl, topaz (Phuldo), green apatite (Nieosla)
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: active (Basha &amp; Braldu 300 mines - JMAR 2022)
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010 || Alam M., Bano Y., Rash
+QA: </description>
+      <Point><coordinates>75.39608,35.79371</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.58">
+	<name>GB-OCC-067 Shigar valley aquamarine (unspecified mi</name>
+	<description>Gems: aquamarine, topaz, tourmaline, fluorite
+Model: LCT/miarolitic pegmatite
+Positional grade: D (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: active (700 mines - JMAR 2022)
+Source: Hu Y. &amp; Lu R. (2018) Aquamarine from Pakistan. Gems &amp; Gemology 54(1) Gem News International. https://www.gia.edu/articles/spring-2018-gemnews-aquamarine-from-pakistan || Badar M.A., Hussain S., Niaz S., Rehman S.U. (2017) X-ray diffraction study of aquamarine from Shigar deposits, Skardu valley. Int
+QA: Regional/valley-level statement only. Shares position with 1.0 other record(s) (settlement fallback).</description>
+      <Point><coordinates>75.6831923,35.4639544</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.59">
+	<name>GB-OCC-068 Hushe</name>
+	<description>Gems: topaz (sometimes pale green)
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: specimen locality
+Source: Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mineral localities of the Northern Areas (modified after Blauwet et al. 1997)&quot; pp.181-187; lat/long from Times Atlas / US BGN gazetteer. https://gsp.gov.pk/report/gems-and-gemmology-in-pakistan-2010
+QA: </description>
+      <Point><coordinates>76.366667,35.466667</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.60">
+	<name>GB-OCC-069 Khaplu</name>
+	<description>Gems: aquamarine, tourmaline, garnet (reported); pale amethyst (gazetteer)
+Model: LCT/miarolitic pegmatite
+Positional grade: C (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: reported only
+Source: Malkani M.S. (2020) Mineral resources of Gilgit Baltistan and Azad Kashmir, Pakistan: an update. Open J. Geology 10:661-702. doi:10.4236/ojg.2020.106030 https://www.scirp.org/journal/PaperDownload.aspx?paperID=101126 || Khan &amp; Kausar (2010) GSP Special Publication, Appendix-II Table 1 &quot;gemstone/mine
+QA: Unverified (compilation-only or unresolved names).</description>
+      <Point><coordinates>76.35,35.2</coordinates></Point>
+  </Placemark>
+  <Placemark id="gb_known_occurrences.61">
+	<name>GB-OCC-071 Ghizer district gem mines (unspecified)</name>
+	<description>Gems: not specified
+Model: other/unknown
+Positional grade: D (A mine-level published ... D valley-level). NOT a verified mine collar.
+Status: reported (300 mines)
+Source: Alam M., Bano Y., Rasheed A., Ali S., Lateef A. (2022) A preliminary investigation of gemstones, mines, miners and problems in Gilgit-Baltistan, Pakistan. J. Mountain Area Research 7:37-43. doi:10.53874/jmar.v7i0.93 https://journal.kiu.edu.pk/index.php/JMAR/article/download/93/50
+QA: Regional/valley-level statement only.</description>
+      <Point><coordinates>74.3029549,35.9233297</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>
