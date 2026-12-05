@@ -1,0 +1,55 @@
+cube,occ,loc,grade,model,index,site_max_pctile,null_frac_below
+GB-T001,GB-OCC-002,Dongat ruby mine (Ganesh area),B,marble-hoste,marble,99.9,0.82
+GB-T001,GB-OCC-002,Dongat ruby mine (Ganesh area),B,marble-hoste,felsic,99.8,0.76
+GB-T001,GB-OCC-003,Halden Garetus ruby mines,C,marble-hoste,marble,99.8,0.24
+GB-T001,GB-OCC-003,Halden Garetus ruby mines,C,marble-hoste,felsic,99.6,0.13
+GB-T001,GB-OCC-004,Dooikar ruby mine,B,marble-hoste,marble,99.7,0.65
+GB-T001,GB-OCC-004,Dooikar ruby mine,B,marble-hoste,felsic,99.7,0.7
+GB-T001,GB-OCC-007,Aliabad spinel-pargasite mine ,C,marble-hoste,marble,99.8,0.26
+GB-T001,GB-OCC-007,Aliabad spinel-pargasite mine ,C,marble-hoste,felsic,99.8,0.33
+GB-T001,GB-OCC-008,Murang and Dagan Das prospects,B,marble-hoste,marble,96.1,0.18
+GB-T001,GB-OCC-008,Murang and Dagan Das prospects,B,marble-hoste,felsic,92.5,0.08
+GB-T001,GB-OCC-009,Muhammadabad spinel occurrence,B,marble-hoste,marble,99.9,0.87
+GB-T001,GB-OCC-009,Muhammadabad spinel occurrence,B,marble-hoste,felsic,99.9,0.86
+GB-T001,GB-OCC-013,Ahmadabad ruby deposit,C,marble-hoste,marble,99.9,0.56
+GB-T001,GB-OCC-013,Ahmadabad ruby deposit,C,marble-hoste,felsic,99.9,0.55
+GB-T001,GB-OCC-017,Karimabad bridge outcrops,C,marble-hoste,marble,99.6,0.12
+GB-T001,GB-OCC-017,Karimabad bridge outcrops,C,marble-hoste,felsic,99.4,0.06
+GB-T002,GB-OCC-001,Gafinis ruby mine,A,marble-hoste,marble,96.4,0.6
+GB-T002,GB-OCC-001,Gafinis ruby mine,A,marble-hoste,felsic,96.6,0.6
+GB-T002,GB-OCC-005,"Saitkutsbul ruby mine, Hasanab",A,marble-hoste,marble,94.5,0.52
+GB-T002,GB-OCC-005,"Saitkutsbul ruby mine, Hasanab",A,marble-hoste,felsic,95.1,0.51
+GB-T002,GB-OCC-006,Bajoring spinel/ruby prospect,B,marble-hoste,marble,99.7,0.8
+GB-T002,GB-OCC-006,Bajoring spinel/ruby prospect,B,marble-hoste,felsic,99.7,0.82
+GB-T002,GB-OCC-010,Dorkahn ruby mine,C,marble-hoste,marble,99.4,0.22
+GB-T002,GB-OCC-010,Dorkahn ruby mine,C,marble-hoste,felsic,99.4,0.22
+GB-T002,GB-OCC-011,Hasanabad mines (general),C,marble-hoste,marble,99.9,0.7
+GB-T002,GB-OCC-011,Hasanabad mines (general),C,marble-hoste,felsic,99.9,0.69
+GB-T002,GB-OCC-012,Fooliskahn,C,marble-hoste,marble,99.9,0.7
+GB-T002,GB-OCC-012,Fooliskahn,C,marble-hoste,felsic,99.9,0.69
+GB-T002,GB-OCC-016,Shispar glacier snout outcrop,C,marble-hoste,marble,99.9,0.7
+GB-T002,GB-OCC-016,Shispar glacier snout outcrop,C,marble-hoste,felsic,99.9,0.69
+GB-T002,GB-OCC-024,Fiqhar,C,LCT/miarolit,marble,99.9,0.66
+GB-T002,GB-OCC-024,Fiqhar,C,LCT/miarolit,felsic,99.6,0.43
+GB-T002,GB-OCC-027,Muchara Nala,C,LCT/miarolit,marble,99.9,0.7
+GB-T002,GB-OCC-027,Muchara Nala,C,LCT/miarolit,felsic,99.9,0.69
+GB-T003,GB-OCC-030,Khaltaro emerald deposit (Rayj,C,emerald: peg,marble,99.9,0.58
+GB-T003,GB-OCC-030,Khaltaro emerald deposit (Rayj,C,emerald: peg,felsic,99.9,0.57
+GB-T003,GB-OCC-034,Dache,C,LCT/miarolit,marble,97.9,0.12
+GB-T003,GB-OCC-034,Dache,C,LCT/miarolit,felsic,97.8,0.2
+GB-T003,GB-OCC-037,Iskere,C,LCT/miarolit,marble,100.0,0.77
+GB-T003,GB-OCC-037,Iskere,C,LCT/miarolit,felsic,100.0,0.77
+GB-T004,GB-OCC-031,Shengus pegmatites,B,LCT/miarolit,marble,89.6,0.02
+GB-T004,GB-OCC-031,Shengus pegmatites,B,LCT/miarolit,felsic,87.3,0.04
+GB-T004,GB-OCC-032,Bulochi pegmatites,C,LCT/miarolit,marble,100.0,0.96
+GB-T004,GB-OCC-032,Bulochi pegmatites,C,LCT/miarolit,felsic,100.0,0.96
+GB-T004,GB-OCC-033,Drot pegmatites,C,LCT/miarolit,marble,100.0,0.57
+GB-T004,GB-OCC-033,Drot pegmatites,C,LCT/miarolit,felsic,100.0,0.6
+GB-T004,GB-OCC-035,Sabsar,C,LCT/miarolit,marble,100.0,0.57
+GB-T004,GB-OCC-035,Sabsar,C,LCT/miarolit,felsic,100.0,0.6
+GB-T004,GB-OCC-036,Chamachhu,C,LCT/miarolit,marble,100.0,0.57
+GB-T004,GB-OCC-036,Chamachhu,C,LCT/miarolit,felsic,100.0,0.6
+GB-T006,GB-OCC-023,Chumar Bakhoor mines,C,LCT/miarolit,marble,100.0,0.88
+GB-T006,GB-OCC-023,Chumar Bakhoor mines,C,LCT/miarolit,felsic,100.0,0.88
+GB-T006,GB-OCC-026,Hopar,C,LCT/miarolit,marble,100.0,0.92
+GB-T006,GB-OCC-026,Hopar,C,LCT/miarolit,felsic,100.0,0.9
