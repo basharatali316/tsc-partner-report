@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baltistan - easy exposed bedrock outcrops for gem prospecting</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>html,body{margin:0;height:100%;font:14px system-ui,sans-serif}#map{position:absolute;top:0;bottom:0;left:0;right:380px}
+#side{position:absolute;top:0;bottom:0;right:0;width:380px;overflow:auto;padding:12px;box-sizing:border-box;background:#fafafa;border-left:1px solid #ccc}
+table{border-collapse:collapse;width:100%;font-size:11.5px}td,th{border-bottom:1px solid #ddd;padding:3px;text-align:left}h2{font-size:16px;margin:4px 0}.n{font-size:11px;color:#555}
+.lbl{background:#fff;border:1px solid #333;border-radius:3px;font-weight:700;font-size:10px;padding:0 3px}
+@media(max-width:700px){#map{right:0;bottom:45%}#side{top:55%;width:100%;border-left:0;border-top:1px solid #ccc}}</style></head><body>
+<div id="map"></div><div id="side"><h2>Baltistan: easy exposed bedrock</h2>
+<div class="n">Outcrops of steep in-situ rock (slope &ge;38&deg;, steeper than loose scree) on high-scoring gem ground, below 4,000 m and within 1.5 km of a road. Each was checked by eye on sub-metre imagery.</div>
+<p><span style="color:#1a1">&#9679;</span> clear rock &nbsp; <span style="color:#f90">&#9679;</span> mixed rock/debris &nbsp; <span style="color:#999">&#9679;</span> debris-mantled / unverified</p>
+<table><tr><th>Point</th><th>Lat, Lon</th><th>Elev m</th><th>Road m</th><th>Imagery check</th><th></th></tr>__ROWS__</table>
+<p class="n">Imagery: Esri World Imagery. Analysis: Sentinel-2 L2A 2024-25, Copernicus DEM, OSM roads (2026-12-05). These are outcrops to inspect, not detected deposits. Confirm Central Karakoram National Park status, licence and community consent first.</p></div>
+<script>
+const FC=__FC__;
+const sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Imagery &copy; Esri, Maxar, Earthstar Geographics'});
+const lab=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:19});
+const topo=L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; OpenStreetMap, SRTM | OpenTopoMap'});
+const map=L.map('map',{layers:[sat,lab]});
+const col=s=>s.startsWith('clear')?'#22bb22':s.startsWith('mixed')?'#ff9900':'#999999';
+const g=L.geoJSON(FC,{pointToLayer:(f,ll)=>{const m=L.circleMarker(ll,{radius:8,color:'#000',weight:1.5,fillColor:col(f.properties.imagery_check),fillOpacity:1});
+ m.bindTooltip(f.properties.code,{permanent:true,direction:'right',className:'lbl',offset:[8,0]});return m;},
+ onEachFeature:(f,l)=>{const p=f.properties;l.bindPopup(`<b>${p.code}</b> &ndash; ${p.locality} (${p.gem})<br>Imagery check: <b>${p.imagery_check}</b><br>${p.lat.toFixed(6)}, ${p.lon.toFixed(6)} | ${p.elev_m} m | slope ${p.slope_deg}&deg;<br>${p.rock_patch_ha} ha steep bedrock patch<br>Road: ${p.road_m} m (leave road at ${p.road_access_lat.toFixed(5)}, ${p.road_access_lon.toFixed(5)})<br>${p.status} (nearest record ${p.nearest_doc}, ${p.dist_doc_km} km)<br><a href="${p.gmaps}" target="_blank">Open in Google Maps</a>`);}}).addTo(map);
+map.fitBounds(g.getBounds().pad(0.1));
+L.control.layers({'Satellite (Esri)':sat,'Topographic':topo},{'Labels':lab,'Outcrops':g}).addTo(map);L.control.scale({imperial:false}).addTo(map);
+</script></body></html>

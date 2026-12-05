@@ -1,0 +1,39 @@
+target_id,locality,district,gem,score,easy_rock_ha,rock_ha,bare_ha,pct_bare_gentle_debris,pct_bare_steep_rock,scene
+GB-T015,Hushe (3 km NE of Hushe),Ghanche,topaz,69.1,687.1,883.6,9002.0,19,57,2025-09-23
+GB-T035,Mungo mines (Mungo),Shigar,aquamarine,61.5,667.5,1023.2,9977.4,24,30,2025-09-13
+GB-T018,Haiderabad (6 km NW of Kharwa),Shigar,topaz,67.0,545.4,961.0,8082.4,17,38,2025-09-13
+GB-G30-PG,3 km N of Lachat,Ghanche,aquamarine,78.8,454.1,658.6,8918.4,23,48,2025-09-23
+GB-T024,Doko (Sisko Zil),Shigar,aquamarine,66.2,447.3,592.3,4988.1,12,42,2025-09-13
+GB-T013,Dassu pegmatites (2 km N of Tiston),Shigar,aquamarine,69.4,403.0,886.6,9216.0,17,40,2025-09-13
+GB-T081,7 km NW of Hushe,Ghanche,ruby,53.9,364.3,445.5,7874.8,29,46,2025-09-23
+GB-G02-RS,10 km E of Tastay,Shigar,ruby,88.3,352.2,920.4,10025.1,28,46,2025-09-13
+GB-T054,10 km E of Tastay,Shigar,ruby,57.4,352.2,920.4,10025.1,28,46,2025-09-13
+GB-T038,Khaplu (2 km N of Saling),Ghanche,aquamarine,61.2,224.6,429.3,5170.2,35,27,2024-10-03
+GB-T033,Stak Nala - Kaska tourmaline mine (11 km N of Istak),Skardu,tourmaline,63.1,139.0,404.6,5742.2,19,35,2025-09-21
+GB-T053,7 km N of Hushe,Ghanche,topaz,58.2,125.6,238.8,2524.0,24,53,2025-09-23
+GB-T091,3 km N of Lachat,Ghanche,ruby,52.1,75.8,148.3,4705.3,19,49,2025-09-23
+GB-T068,16 km N of Broq,Shigar,ruby,55.7,69.0,239.0,9395.5,22,46,2025-09-13
+GB-T050,4 km SW of Hushe,Ghanche,topaz,58.3,58.9,126.7,8212.8,19,56,2025-09-23
+GB-T084,8 km W of Hushe,Ghanche,ruby,53.2,46.0,73.4,4363.4,20,55,2025-09-23
+GB-G09-RS,16 km N of Broq,Shigar,ruby,85.6,44.0,202.2,7947.5,20,52,2025-09-13
+GB-T089,Khorkondo,Ghanche,ruby,52.5,20.8,32.5,2452.7,19,42,2025-09-23
+GB-T067,7 km N of Dassu,Shigar,aquamarine,56.4,0.0,314.5,5528.8,30,33,2025-09-13
+GB-T060,14 km NW of Hushe,Ghanche,ruby,56.9,0.0,62.4,7615.5,28,45,2025-09-23
+GB-T055,16 km N of Broq,Shigar,ruby,57.2,0.0,57.8,5634.9,26,41,2025-09-13
+GB-T041,20 km N of Broq,Shigar,ruby,60.1,0.0,645.0,8879.0,14,48,2025-09-13
+GB-T088,13 km N of Chokpiong,Shigar,ruby,52.6,0.0,0.1,4620.7,25,50,2025-09-13
+GB-T080,13 km NE of Askole,Shigar,ruby,54.0,0.0,87.2,7648.9,38,36,2025-09-13
+GB-T071,14 km N of Barjand,Shigar,ruby,55.3,0.0,13.2,6396.3,46,27,2025-09-13
+GB-T072,9 km NE of Tastay,Shigar,ruby,55.2,0.0,314.0,9671.2,29,41,2025-09-13
+GB-T070,15 km E of Tastay,Shigar,ruby,55.4,0.0,437.6,5233.3,14,44,2025-09-13
+GB-T093,3 km NE of Shah Sultan,Ghanche,ruby,51.9,0.0,2.0,2692.3,23,29,2025-09-13
+GB-T092,17 km NE of Shah Sultan,Shigar,ruby,51.9,0.0,0.0,1302.2,22,46,2025-09-13
+GB-T090,5 km N of Surungo,Shigar,ruby,52.1,0.0,1.1,3076.4,15,44,2025-09-13
+GB-G01-RS,20 km N of Broq,Shigar,ruby,92.5,0.0,645.0,8879.0,14,48,2025-09-13
+GB-T094,20 km E of Hispar,Shigar,ruby,51.6,0.0,0.0,4254.8,38,32,2025-09-13
+GB-G07-RS,14 km NW of Hushe,Ghanche,ruby,87.5,0.0,62.4,7615.5,28,45,2025-09-23
+GB-G03-RS,16 km N of Broq,Shigar,ruby,88.0,0.0,57.8,5634.9,26,41,2025-09-13
+GB-G11-PG,16 km N of Broq,Shigar,aquamarine,85.2,0.0,2.8,6915.6,21,43,2025-09-13
+GB-G12-RS,15 km E of Tastay,Shigar,ruby,85.2,0.0,437.6,5233.3,14,44,2025-09-13
+GB-G13-RS,14 km N of Barjand,Shigar,ruby,85.1,0.0,13.2,6396.3,46,27,2025-09-13
+GB-G15-RS,9 km NE of Tastay,Shigar,ruby,84.9,0.0,314.0,9671.2,29,41,2025-09-13
