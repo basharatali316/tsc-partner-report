@@ -1,0 +1,9 @@
+scheme,model,AUC_mean,AUC_min,AUC_max,folds,fold_AUCs
+spatial leave-one-cluster-out,RandomForest,0.6024906434885502,0.1587901701323251,0.80466472303207,5,"[0.691, 0.687, 0.671, 0.805, 0.159]"
+spatial leave-one-cluster-out,XGBoost,0.5693734987858854,0.30245746691871456,0.7714285714285715,5,"[0.604, 0.739, 0.429, 0.771, 0.302]"
+spatial leave-one-cluster-out,XGBoost+ASTER,0.6408549423888695,0.4763705103969754,0.7061224489795919,5,"[0.655, 0.687, 0.679, 0.706, 0.476]"
+spatial leave-one-cluster-out,Knowledge v20 (no training),0.7239562073179255,0.2215743440233236,0.998109640831758,5,"[0.744, 0.695, 0.962, 0.222, 0.998]"
+random stratified 5-fold (optimistic),RandomForest,0.8007500000000001,0.6216666666666667,0.9825,5,"[0.731, 0.983, 0.622, 0.766, 0.903]"
+random stratified 5-fold (optimistic),XGBoost,0.7533125,0.5529166666666667,0.9595833333333333,5,"[0.777, 0.96, 0.553, 0.715, 0.762]"
+random stratified 5-fold (optimistic),XGBoost+ASTER,0.788125,0.7112499999999999,0.925,5,"[0.74, 0.925, 0.711, 0.745, 0.82]"
+random stratified 5-fold (optimistic),Knowledge v20 (no training),0.6781666666666668,0.44,0.9400000000000001,5,"[0.44, 0.536, 0.94, 0.65, 0.825]"

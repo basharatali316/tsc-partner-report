@@ -1,0 +1,16 @@
+{
+ "note": "see STAGE4 report section 3 for the membership functions and rationale",
+ "layers": [
+  "peg_domain",
+  "peg_suture",
+  "peg_felsic",
+  "struct_lineament",
+  "rub_domain",
+  "rub_mkt",
+  "rub_carbonate",
+  "rub_tirmafic_exp",
+  "eme_mafic",
+  "eme_domain",
+  "eme_margin"
+ ]
+}

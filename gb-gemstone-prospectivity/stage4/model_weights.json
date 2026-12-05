@@ -1,0 +1,27 @@
+{
+ "pegmatite": {
+  "peg_domain": 0.4,
+  "peg_suture": 0.35,
+  "peg_felsic": 0.2,
+  "struct_lineament": 0.05
+ },
+ "ruby_spinel": {
+  "rub_domain": 0.35,
+  "rub_mkt": 0.35,
+  "rub_carbonate": 0.25,
+  "struct_lineament": 0.05
+ },
+ "ruby_spinel_exp_tirmafic": {
+  "rub_domain": 0.3,
+  "rub_mkt": 0.3,
+  "rub_carbonate": 0.2,
+  "rub_tirmafic_exp": 0.15,
+  "struct_lineament": 0.05
+ },
+ "emerald": {
+  "eme_contact": 0.4,
+  "eme_domain": 0.25,
+  "eme_margin": 0.25,
+  "struct_lineament": 0.1
+ }
+}
