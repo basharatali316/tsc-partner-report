@@ -14,6 +14,8 @@ ESUN=[1845.99,1555.74,1119.47,231.25,79.81,74.99,68.66,59.74,56.92]
 mpc=pystac_client.Client.open("https://planetarycomputer.microsoft.com/api/stac/v1",modifier=pc.sign_inplace)
 inv=pd.read_csv("/home/user/tsc-partner-report/gb-gemstone-prospectivity/stage1/scene_inventory_selected.csv")
 ids=inv[inv.sensor.str.startswith("ASTER")].id.tolist()
+# Stage 3 gap-fill: extra scenes (cloud<=25%, Jun-Nov) over Haramosh / Stak / Chumar Bakhoor, same QC
+if os.path.exists("aster_gapfill_ids.txt"): ids+= [x for x in open("aster_gapfill_ids.txt").read().split() if x not in ids]
 KEYS=["alohRBD6","mgohRBD8","calciteCLI","ferric","carbTIR_CI","quartzTIR_QI","maficTIR_MI"]
 acc={k:np.zeros((grid.H,grid.W),"float32") for k in KEYS}; cnt={k:np.zeros((grid.H,grid.W),"float32") for k in KEYS}
 q3acc={k:np.full((grid.H,grid.W),np.nan,"float32") for k in ["alohRBD6","mgohRBD8","calciteCLI"]}

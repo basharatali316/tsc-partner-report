@@ -1,0 +1,53 @@
+model,layer,background,n_occ,occ_median,bg_median,AUC,p
+LCT/miarolitic pegmatite,S2 OH/CO3 B11/B12 z,local 5-25 km,24,-0.222,-0.237,0.498,0.9697182178497314
+LCT/miarolitic pegmatite,S2 OH/CO3 B11/B12 z,AOI-wide,24,-0.222,0.043,0.394,0.07155637443065643
+marble-hosted ruby/spinel,S2 OH/CO3 B11/B12 z,local 5-25 km,13,-0.271,-0.237,0.472,0.7272526621818542
+marble-hosted ruby/spinel,S2 OH/CO3 B11/B12 z,AOI-wide,13,-0.271,0.043,0.342,0.049507398158311844
+LCT/miarolitic pegmatite,S2 ferric B4/B2 z,local 5-25 km,24,0.106,-0.044,0.554,0.3573218882083893
+LCT/miarolitic pegmatite,S2 ferric B4/B2 z,AOI-wide,24,0.106,0.119,0.462,0.5157443284988403
+marble-hosted ruby/spinel,S2 ferric B4/B2 z,local 5-25 km,13,-0.194,-0.044,0.419,0.31148210167884827
+marble-hosted ruby/spinel,S2 ferric B4/B2 z,AOI-wide,13,-0.194,0.119,0.327,0.031167490407824516
+LCT/miarolitic pegmatite,S2 ferrous z,local 5-25 km,24,0.486,0.282,0.586,0.14388780295848846
+LCT/miarolitic pegmatite,S2 ferrous z,AOI-wide,24,0.486,-0.01,0.706,0.00048301450442522764
+marble-hosted ruby/spinel,S2 ferrous z,local 5-25 km,13,0.552,0.282,0.605,0.19215282797813416
+marble-hosted ruby/spinel,S2 ferrous z,AOI-wide,13,0.552,-0.01,0.739,0.0028330667410045862
+LCT/miarolitic pegmatite,S2 Crosta hydroxyl,local 5-25 km,24,-0.45,-0.065,0.41,0.12831303477287292
+LCT/miarolitic pegmatite,S2 Crosta hydroxyl,AOI-wide,24,-0.45,0.01,0.361,0.01871636137366295
+marble-hosted ruby/spinel,S2 Crosta hydroxyl,local 5-25 km,13,-0.201,-0.065,0.413,0.276644229888916
+marble-hosted ruby/spinel,S2 Crosta hydroxyl,AOI-wide,13,-0.201,0.01,0.366,0.09386453777551651
+LCT/miarolitic pegmatite,S2 Crosta iron,local 5-25 km,24,-0.309,-0.233,0.455,0.4515911042690277
+LCT/miarolitic pegmatite,S2 Crosta iron,AOI-wide,24,-0.309,-0.006,0.356,0.015093675814568996
+marble-hosted ruby/spinel,S2 Crosta iron,local 5-25 km,13,-0.458,-0.233,0.384,0.14954014122486115
+marble-hosted ruby/spinel,S2 Crosta iron,AOI-wide,13,-0.458,-0.006,0.279,0.005928643047809601
+LCT/miarolitic pegmatite,ASTER Al-OH RBD6 z,local 5-25 km,14,0.289,0.198,0.623,0.11336266249418259
+LCT/miarolitic pegmatite,ASTER Al-OH RBD6 z,AOI-wide,14,0.289,0.2,0.628,0.09720534831285477
+marble-hosted ruby/spinel,ASTER Al-OH RBD6 z,local 5-25 km,6,-0.06,0.198,0.33,0.15268924832344055
+marble-hosted ruby/spinel,ASTER Al-OH RBD6 z,AOI-wide,6,-0.06,0.2,0.312,0.11213482916355133
+LCT/miarolitic pegmatite,ASTER Mg-OH/CO3 RBD8 z,local 5-25 km,14,0.376,0.389,0.456,0.573949933052063
+LCT/miarolitic pegmatite,ASTER Mg-OH/CO3 RBD8 z,AOI-wide,14,0.376,0.292,0.508,0.9152215123176575
+marble-hosted ruby/spinel,ASTER Mg-OH/CO3 RBD8 z,local 5-25 km,6,0.357,0.389,0.434,0.5826025009155273
+marble-hosted ruby/spinel,ASTER Mg-OH/CO3 RBD8 z,AOI-wide,6,0.357,0.292,0.496,0.9768385887145996
+LCT/miarolitic pegmatite,ASTER calcite CLI z,local 5-25 km,14,0.014,0.288,0.364,0.07890968769788742
+LCT/miarolitic pegmatite,ASTER calcite CLI z,AOI-wide,14,0.014,0.234,0.4,0.19465696811676025
+marble-hosted ruby/spinel,ASTER calcite CLI z,local 5-25 km,6,0.276,0.288,0.48,0.8681432604789734
+marble-hosted ruby/spinel,ASTER calcite CLI z,AOI-wide,6,0.276,0.234,0.527,0.8237977623939514
+LCT/miarolitic pegmatite,ASTER TIR quartz z,local 5-25 km,14,0.225,-0.122,0.657,0.04314480349421501
+LCT/miarolitic pegmatite,ASTER TIR quartz z,AOI-wide,14,0.225,-0.107,0.655,0.04540373012423515
+marble-hosted ruby/spinel,ASTER TIR quartz z,local 5-25 km,6,0.336,-0.122,0.76,0.02513217367231846
+marble-hosted ruby/spinel,ASTER TIR quartz z,AOI-wide,6,0.336,-0.107,0.761,0.02673523873090744
+LCT/miarolitic pegmatite,ASTER TIR mafic z,local 5-25 km,14,0.066,-0.33,0.693,0.01257252972573042
+LCT/miarolitic pegmatite,ASTER TIR mafic z,AOI-wide,14,0.066,-0.164,0.637,0.07595463842153549
+marble-hosted ruby/spinel,ASTER TIR mafic z,local 5-25 km,6,0.809,-0.33,0.943,4.921720119455131e-06
+marble-hosted ruby/spinel,ASTER TIR mafic z,AOI-wide,6,0.809,-0.164,0.934,1.1824093235190958e-05
+LCT/miarolitic pegmatite,Lineament density,local 5-25 km,24,0.489,0.539,0.396,0.07867066562175751
+LCT/miarolitic pegmatite,Lineament density,AOI-wide,24,0.489,0.519,0.424,0.20010226964950562
+marble-hosted ruby/spinel,Lineament density,local 5-25 km,13,0.586,0.539,0.559,0.46115055680274963
+marble-hosted ruby/spinel,Lineament density,AOI-wide,13,0.586,0.519,0.581,0.3145276606082916
+LCT/miarolitic pegmatite,Slope deg,local 5-25 km,24,32.067,31.807,0.51,0.8625645041465759
+LCT/miarolitic pegmatite,Slope deg,AOI-wide,24,32.067,29.96,0.598,0.0962008610367775
+marble-hosted ruby/spinel,Slope deg,local 5-25 km,13,30.424,31.807,0.453,0.5590676069259644
+marble-hosted ruby/spinel,Slope deg,AOI-wide,13,30.424,29.96,0.517,0.8335034847259521
+LCT/miarolitic pegmatite,Elevation m,local 5-25 km,24,2892.031,4235.272,0.163,1.2115195957562719e-08
+LCT/miarolitic pegmatite,Elevation m,AOI-wide,24,2892.031,4317.011,0.142,1.3400869303126228e-09
+marble-hosted ruby/spinel,Elevation m,local 5-25 km,13,2566.632,4235.272,0.099,5.813192842651915e-07
+marble-hosted ruby/spinel,Elevation m,AOI-wide,13,2566.632,4317.011,0.085,2.3067532595177909e-07

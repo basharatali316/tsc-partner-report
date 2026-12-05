@@ -2,6 +2,7 @@
 (controls for access/region bias) and (b) AOI-wide background. Mean within 2 km radius. Mann-Whitney U, two-sided."""
 import numpy as np, pandas as pd, geopandas as gpd, rasterio
 from scipy import ndimage, stats
+from scipy.signal import fftconvolve
 import grid
 P="/home/user/tsc-partner-report/gb-gemstone-prospectivity/"
 occ=gpd.read_file(P+"stage2/gb_known_occurrences.gpkg").to_crs(grid.CRS); occ=occ[occ.train_unique==1]
@@ -17,7 +18,7 @@ loc=loc[rng.choice(len(loc),3000,replace=False)]; reg=reg[rng.choice(len(reg),50
 rows=[]
 for name,f in L.items():
     a=rasterio.open(grid.R+f).read(1).astype("float32"); ok=np.isfinite(a)
-    s=ndimage.convolve(np.where(ok,a,0),k,mode="constant"); n=ndimage.convolve(ok.astype("float32"),k,mode="constant")
+    s=fftconvolve(np.where(ok,a,0),k,mode="same"); n=fftconvolve(ok.astype("float32"),k,mode="same")
     sm=np.where(n>k.sum()*0.1,s/np.maximum(n,1),np.nan)
     for model in ["LCT/miarolitic pegmatite","marble-hosted ruby/spinel"]:
         sel=(occ.deposit_model==model).values
