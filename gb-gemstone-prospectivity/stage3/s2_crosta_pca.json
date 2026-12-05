@@ -1,0 +1,32 @@
+{
+ "hydroxyl": {
+  "pc": 4,
+  "loadings": {
+   "b_blue_mean": 0.357,
+   "b_nir08_mean": -0.41,
+   "b_swir16_mean": 0.644,
+   "b_swir22_mean": -0.539
+  },
+  "var": [
+   0.8076,
+   0.1588,
+   0.0284,
+   0.0051
+  ]
+ },
+ "iron": {
+  "pc": 4,
+  "loadings": {
+   "b_blue_mean": -0.649,
+   "b_red_mean": 0.734,
+   "b_nir08_mean": -0.2,
+   "b_swir16_mean": -0.021
+  },
+  "var": [
+   0.7802,
+   0.1948,
+   0.0198,
+   0.0051
+  ]
+ }
+}

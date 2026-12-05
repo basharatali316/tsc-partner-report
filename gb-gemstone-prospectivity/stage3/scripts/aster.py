@@ -40,6 +40,8 @@ for n,i in enumerate(ids):
         return out
     vn=onto("VNIR"); tir=onto("TIR")
     dn=np.concatenate([vn,sw]); valid=np.all(dn>0,0)
+    from scipy.ndimage import binary_erosion
+    valid=binary_erosion(valid,iterations=40)   # drop 1.2 km inside scene edges: SWIR band-to-band misregistration/smear at L1T scene ends (Stage 3 QA)
     refl=np.empty_like(dn)
     for b in range(9):
         L=(dn[b]-1)*UCC.get(gl[b],[np.nan]*9)[b]; refl[b]=np.pi*L*d**2/(ESUN[b]*np.cos(np.radians(sz)))
@@ -50,6 +52,11 @@ for n,i in enumerate(ids):
         valid&=(ndsi<0.4)&(ndvi<0.3)&(R(3)>0.04)&(R(4)>0.03)&np.all(tir>0,0)
         idx={"alohRBD6":(R(5)+R(7))/(2*R(6)),"mgohRBD8":(R(7)+R(9))/(2*R(8)),"calciteCLI":(R(6)/R(8))*(R(9)/R(8)),
              "ferric":R(2)/R(1),"carbTIR_CI":B13/B14,"quartzTIR_QI":B11*B11/(B10*B12),"maficTIR_MI":B12/B13}
+    # Scene QC (Stage 3): reject scenes with heavy-tailed index distributions (striping/detector/cloud artefacts)
+    zq={k:np.nanpercentile(rz(idx[k],valid),99) for k in ("alohRBD6","mgohRBD8","calciteCLI")}
+    if max(zq.values())>10:
+        log.append(dict(id=i,date=it.datetime.date().isoformat(),gains=" ".join(gl),valid_frac=float(valid.mean()),sun_elev=it.properties["view:sun_elevation"],status="REJECTED: index z p99 "+str({k:round(float(v),1) for k,v in zq.items()})))
+        print(n,i,"REJECTED",zq,flush=True); continue
     for k,a in idx.items():
         z=rz(a,valid)
         dst=np.full((grid.H,grid.W),np.nan,"float32")
@@ -58,7 +65,7 @@ for n,i in enumerate(ids):
         if k in q3acc:
             d3=np.full_like(dst,np.nan); reproject(z,d3,src_transform=T,src_crs=C,dst_transform=grid.T,dst_crs=grid.CRS,resampling=Resampling.q3,src_nodata=np.nan,dst_nodata=np.nan)
             q3acc[k]=np.fmax(q3acc[k],d3)
-    log.append(dict(id=i,date=it.datetime.date().isoformat(),gains=" ".join(gl),valid_frac=float(valid.mean()),sun_elev=it.properties["view:sun_elevation"]))
+    log.append(dict(id=i,date=it.datetime.date().isoformat(),gains=" ".join(gl),valid_frac=float(valid.mean()),sun_elev=it.properties["view:sun_elevation"],status="used"))
     print(n,i,it.datetime.date(),f"valid {valid.mean():.2f}",f"{time.time()-t0:.0f}s",flush=True)
 m=grid.aoimask()
 for k in KEYS:

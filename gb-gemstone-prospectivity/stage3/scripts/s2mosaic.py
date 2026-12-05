@@ -29,7 +29,7 @@ def crosta(bnames,target,opp):
     X=np.stack([mos[b][valid] for b in bnames],1); mu=X.mean(0); C=np.cov((X-mu).T); ev,V=np.linalg.eigh(C); V=V[:,::-1]; ev=ev[::-1]
     i_t,i_o=bnames.index(target),bnames.index(opp)
     score=[abs(V[i_t,j]-V[i_o,j]) * (np.sign(V[i_t,j])!=np.sign(V[i_o,j])) for j in range(len(bnames))]
-    j=int(np.argmax(score)); vec=V[:,j]*(1 if V[i_o,j]<0 else -1)   # sign so that anomaly (low target/high opp... ) is bright
+    j=int(np.argmax(score)); vec=V[:,j]*(1 if V[i_o,j]>0 else -1)   # bright = high reflectance in the non-absorbing band (opp), low in the absorbing band (target)
     pc=np.full((grid.H,grid.W),np.nan,"float32"); pc[valid]=(X-mu)@vec
     return pc,j,vec,ev/ev.sum()
 pcs={}

@@ -6,7 +6,7 @@ import grid, mapkit as mk
 P=mk.P+"stage3/"
 used=pd.read_csv(P+"s2_scenes_used.csv"); d0,d1=used.date.min(),used.date.max()
 S2SRC=f"Sentinel-2 L2A (ESA Copernicus) via Element 84 Earth Search: masked median of the 3 best distinct Aug–Oct dates per MGRS tile, 54 scenes, {d0} to {d1} (list: s2_scenes_used.csv); 20 m processed, 60 m display."
-astr=pd.read_csv(P+"aster_scenes_used.csv"); ASRC=f"ASTER L1T (NASA/METI) via Microsoft Planetary Computer: {len(astr)} scenes {astr.date.min()} to {astr.date.max()} (aster_scenes_used.csv); TOA reflectance; per-scene robust z-scores."
+astr=pd.read_csv(P+"aster_scenes_used.csv"); astr=astr[astr.status=="used"]; ASRC=f"ASTER L1T (NASA/METI) via Microsoft Planetary Computer: {len(astr)} scenes (2 rejected by QC) {astr.date.min()} to {astr.date.max()} (aster_scenes_used.csv); TOA reflectance; per-scene robust z-scores."
 DSRC="Copernicus DEM GLO-30 (ESA/Airbus) via Microsoft Planetary Computer, resampled to 60 m."
 STR="Districts: geoBoundaries ADM2 2019. Magenta: derived sutures (Hasterok et al. 2022; ±5–20 km)."
 m=grid.aoimask()[::2,::2]; valid=mk.read("s2_valid_mask_60m.tif")>0
