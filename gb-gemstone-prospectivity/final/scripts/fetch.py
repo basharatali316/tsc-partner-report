@@ -6,7 +6,8 @@ os.environ.update(GDAL_DISABLE_READDIR_ON_OPEN="EMPTY_DIR",AWS_NO_SIGN_REQUEST="
 P="/home/user/tsc-partner-report/gb-gemstone-prospectivity/"
 D=pd.read_csv(P+"final/GB_gem_targets_database.csv")
 G=gpd.read_file(P+"final/GB_gem_targets.gpkg",layer="targets")
-sel=G[G["Top-20 rank"].notna()|G["Recommendation"].str.startswith("LOW-COST")].copy()
+if os.environ.get("SEL")=="baltistan": sel=G[G.District.isin(["Skardu","Shigar","Ghanche","Kharmang"])].copy()   # Baltistan division
+else: sel=G[G["Top-20 rank"].notna()|G["Recommendation"].str.startswith("LOW-COST")].copy()
 es=pystac_client.Client.open("https://earth-search.aws.element84.com/v1")
 os.makedirs("cubes",exist_ok=True)
 def s3(h): return h.replace("s3://copernicus-dem-30m/","https://copernicus-dem-30m.s3.amazonaws.com/")
