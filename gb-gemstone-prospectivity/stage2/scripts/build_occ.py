@@ -66,6 +66,7 @@ o=pd.DataFrame(rows)
 OV={"GB-OCC-013":(36.3055,74.7328,"C","OSM Nominatim 'Ahmadabad, Hunza' (Lower Hunza tehsil); first automatic match was a homonym in Kharmang - rejected"),
     "GB-OCC-014":(None,None,"U","Automatic match (Hussainabad cricket stadium, Gojal, 36.68N) rejected: not the Hunza ruby-belt village; left unlocated"),
     "GB-OCC-061":(35.6504,75.5277,"C","OSM Nominatim 'Mungo, Shigar'"),
+    "GB-OCC-007":(36.317222,74.653333,"C","Published GSP 2010 coordinate retained, but Stage 3 S2 10 m check places it inside Aliabad settlement/orchards: treated as village-level"),
     "GB-OCC-039":(35.8289,74.8892,"D","OSM Nominatim 'Ishkapal' matched Ishkapal Glacier only - valley-level")}
 for k,(la,lo,gr,m) in OV.items():
     j=o.index[o.occ_id==k][0]; o.loc[j,["lat","lon","pos_grade","loc_method"]]=[la,lo,gr,m]
