@@ -1,0 +1,11 @@
+{
+ "aoi_km2": 69040.0,
+ "s2_tiles": 18,
+ "s2_candidates": 1744,
+ "s2_best_median_snow": 6.499096,
+ "landsat_scenes": 190,
+ "aster_swir_scenes": 22,
+ "aster_aoi_coverage": 0.437,
+ "dem_tiles": 15,
+ "s1_rtc_aug_sep_2025": 89
+}
