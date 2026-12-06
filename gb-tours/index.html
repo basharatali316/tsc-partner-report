@@ -70,6 +70,7 @@ details ol{margin:6px 0 0;padding-left:1.4em;font-size:15px}
 .price strong{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:36px;line-height:1;color:var(--apricot-ink);white-space:nowrap}
 .price small{display:block;color:var(--soft);font-size:14px;white-space:nowrap}
 .private{margin-top:22px;font-size:16px}
+.nofly{margin:0;font-size:14px;color:var(--soft)}
 .when{background:var(--ice)}
 .when .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .when figure{margin:0;border-radius:20px;overflow:hidden;position:relative}
@@ -228,6 +229,7 @@ footer b{color:#fff;display:block;margin-bottom:4px}
     <details><summary>Is it safe?</summary><p>Hunza and Baltistan are known for their hospitality and see many visitors each year. Our routes follow current government travel advice, and you have a 24-hour emergency contact while you travel.</p></details>
     <details><summary>What if the mountain flight is cancelled?</summary><p>Flights to Skardu and Gilgit wait for clear weather. Each itinerary has spare time, and in summer we drive the Babusar Pass instead, at our cost.</p></details>
     <details><summary>How fit do I need to be?</summary><p>Hunza Highlights and Best of Gilgit-Baltistan have walks of up to 3 hours. K2 Base Camp means 6 to 8 hours a day on glacier for two weeks and needs trekking experience.</p></details>
+    <details><summary>Are international flights included?</summary><p>No. Trip prices run from Islamabad to Islamabad, so you book and pay for your own flight there and back, from wherever you live. The flight north to Skardu or Gilgit is included. If you'd like, we can book your international flights for you at the airline's fare, and you pay for them separately from the trip.</p></details>
     <details><summary>Can I travel solo?</summary><p>Yes. Share a room with another guest at no extra cost, or choose your own room in the price tool.</p></details>
     <details><summary>How do I book?</summary><p>A 25% deposit secures your place, and the balance is due 10 weeks before you travel.</p></details>
   </div>
@@ -273,6 +275,7 @@ const drawTrips=()=>{$('tripList').innerHTML=T.map(t=>`<article class="trip${t.s
   <ul>${t.hi.map(h=>`<li>${h}</li>`).join('')}</ul>
   <details><summary>Day by day</summary><ol>${t.it.map(d=>`<li>${d}</li>`).join('')}</ol></details>
   <div class="price"><div><small>Per person, from</small><strong data-usd="${t.land}">${money(t.land)}</strong></div><div style="text-align:right"><small>Own room</small><b style="white-space:nowrap">+${money(t.single)}</b></div></div>
+  <p class="nofly">Islamabad to Islamabad. International flights not included.</p>
   <button class="btn ${t.star?'pri':'ghost'}" type="button" data-pick="${t.id}">Price this trip</button></div></article>`).join('')};
 
 const seg=(el,items,key)=>{$(el).innerHTML=items.map(i=>`<button type="button" data-v="${i.id}" aria-pressed="${st[key]===i.id}">${i.n||i.name}</button>`).join('');
