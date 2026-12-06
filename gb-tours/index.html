@@ -4,227 +4,197 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apricot Road Journeys</title>
+<link rel="artifact-thumbnail" href="img/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: a travel company's whole website, warm and confident
-   IDEA a hand-painted Karakoram Highway poster in apricot season; every trip is a road of stops
-   PICTURE full-bleed layered Hunza scene: Rakaposhi, Baltit Fort, blossom terraces, the road and a jeep
-   COLOUR glacier lapis sky and bands, apricot accent, blossom pink support, snow white; night sky in dark
+/* VOICE occasion: a travel company's website, calm and confident, photography first
+   IDEA a printed travel brochure for the Karakoram: big photographs, three trips, one price
+   PICTURE full-bleed photograph of Rakaposhi above Hunza; each trip led by its own photo
+   COLOUR glacier lapis bands, apricot accent, white ground; deep night-blue in dark
    TYPE DM Serif Display for titles + Mulish for text
-   LAYOUT laptop: scene fills the first screen, title in its sky corner, facts strip on its base; phone: title, scene, facts stacked */
+   LAYOUT laptop: photo hero with title in its lower-left; three equal trip columns; phone: stacked */
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0c1826);--ink:light-dark(#132433,#e9f0f5);--soft:light-dark(#4a5d6c,#a9bccb);
---lapis:light-dark(#14476e,#0f2f4c);--lapis2:light-dark(#1d5e8e,#173e60);--ice:light-dark(#e3f1f8,#13263a);
---apricot:light-dark(#e9782f,#f29a55);--apricot-ink:light-dark(#b4521a,#f6ad70);--blossom:light-dark(#f7cdd3,#7a4b57);
---line:light-dark(#d4e2ec,#24384c);--card:light-dark(#ffffff,#112236);
---sky1:light-dark(#2f7db6,#0a1424);--sky2:light-dark(#a9d6ee,#1d3552);--far:light-dark(#b9d3e4,#2a4057);--snow:light-dark(#ffffff,#dfe8f0);
---snowsh:light-dark(#c8dcea,#8ea3b8);--rock:light-dark(#8a6a52,#3e3a3c);--rocksh:light-dark(#6c5040,#2c292c);--ridge:light-dark(#a88a5e,#3a3a34);
---field:light-dark(#7fa54a,#2f4a2a);--field2:light-dark(#9cbf5a,#3b5a31);--road:light-dark(#e9dcc3,#5a5346)}
+--lapis:light-dark(#14476e,#0f2f4c);--ice:light-dark(#e8f3f9,#13263a);
+--apricot:light-dark(#e9782f,#f29a55);--apricot-ink:light-dark(#b4521a,#f6ad70);
+--line:light-dark(#d4e2ec,#24384c);--card:light-dark(#ffffff,#112236)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Mulish,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
 h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
-h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:24px}
-p{margin:.4em 0 0;max-width:68ch}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:28px}
+p{margin:.4em 0 0;max-width:66ch}
 a{color:inherit}
-.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 .lede{color:var(--soft);font-size:17px}
-nav.top{position:sticky;top:0;z-index:20;background:var(--lapis);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding:10px max(5vw,16px)}
-.brand{font-family:"DM Serif Display",Georgia,serif;font-size:22px;text-decoration:none;display:flex;align-items:center;gap:8px;margin-right:auto}
-.brand svg{width:26px;height:26px}
-nav.top .links{display:flex;flex-wrap:wrap;gap:4px 18px}
-nav.top .links a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 0;opacity:.92}
-nav.top .links a:hover{opacity:1;text-decoration:underline}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:999px;border:2px solid transparent;font:800 15px Mulish,sans-serif;text-decoration:none;cursor:pointer}
+nav.top{position:sticky;top:0;z-index:20;background:var(--lapis);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:10px max(5vw,16px)}
+.brand{font-family:"DM Serif Display",Georgia,serif;font-size:22px;text-decoration:none;margin-right:auto}
+nav.top .links{display:flex;flex-wrap:wrap;gap:4px 20px}
+nav.top .links a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 0}
+nav.top .links a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 22px;border-radius:999px;border:2px solid transparent;font:800 15px Mulish,sans-serif;text-decoration:none;cursor:pointer}
 .btn.pri{background:var(--apricot);color:#1d1006}.btn.pri:hover{filter:brightness(1.07)}
 .btn.ghost{border-color:currentColor;background:transparent;color:inherit}
-.btn:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--apricot);outline-offset:2px}
-.hero{position:relative;background:var(--sky1);color:#fff;min-height:min(84svh,780px);display:grid;grid-template-rows:1fr auto;overflow:hidden}
-.hero svg.scene{position:absolute;inset:0;width:100%;height:100%}
-.hero .copy{position:relative;padding:clamp(28px,4.5vw,60px) max(5vw,16px) 0;max-width:720px}
-.hero h1{font-size:clamp(40px,5.6vw,66px);text-shadow:0 2px 18px rgb(0 20 40/.35)}
-.hero .copy p{font-size:clamp(17px,1.6vw,19px);text-shadow:0 1px 10px rgb(0 20 40/.5);max-width:46ch}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.facts{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13em),1fr));gap:1px;background:rgb(255 255 255/.25);margin-top:clamp(110px,16vh,200px)}
-.facts div{background:var(--lapis);padding:16px max(2vw,16px)}
-.facts b{display:block;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:26px;line-height:1.1}
-.facts span{font-size:14px;opacity:.9}
-.filters{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin:24px 0 8px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--ice)}
-.filters label{display:grid;gap:4px;font-size:14px;font-weight:600}
-select,input,textarea{font:16px Mulish,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;min-height:44px;padding:8px 12px}
-textarea{min-height:96px;resize:vertical;width:100%}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Mulish,sans-serif;cursor:pointer}
-.chip[aria-pressed=true]{background:var(--lapis);border-color:var(--lapis);color:#fff}
-.count{color:var(--soft);font-size:15px;margin:10px 0 18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,272px),1fr));gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
-.card .head{background:var(--lapis);color:#fff;padding:18px 20px 16px}
-.card .tag{display:inline-block;font-size:13px;font-weight:800;background:var(--blossom);color:#3a1a22;border-radius:999px;padding:2px 10px;margin-bottom:8px}
-:root[data-theme=dark] .card .tag{color:#fff}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .card .tag{color:#fff}}
-.route{display:flex;align-items:flex-start;margin:16px 0 2px;position:relative}
-.route::before{content:"";position:absolute;left:6px;right:6px;top:6px;height:3px;background:var(--apricot);border-radius:2px}
-.stop{flex:1 1 0;position:relative;font-size:13px;line-height:1.2;padding-top:20px;text-align:center}
-.stop:first-child{text-align:left}.stop:last-child{text-align:right}
-.stop::before{content:"";position:absolute;top:0;left:50%;margin-left:-7px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--apricot)}
-.stop:first-child::before{left:0;margin:0}.stop:last-child::before{left:auto;right:0;margin:0}
-.card .body{padding:16px 20px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
-.meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font-size:14px}
-.meta div{background:var(--ice);border-radius:10px;padding:8px 10px}
-.meta b{display:block;font-size:15px}
-.card ul{margin:0;padding-left:1.1em}
-.price{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline;border-top:1px solid var(--line);padding-top:12px;margin-top:auto}
-.price strong{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:32px;color:var(--apricot-ink);white-space:nowrap}
-.price small{color:var(--soft);font-size:14px;white-space:nowrap}
-details.days summary{cursor:pointer;font-weight:800;padding:10px 0;color:var(--apricot-ink)}
-details.days ol{margin:4px 0 0;padding-left:1.4em;font-size:15px}
-details.days li{margin-bottom:4px}
-.empty{padding:28px;border:2px dashed var(--line);border-radius:14px;text-align:center;color:var(--soft)}
-.cal-band{background:var(--ice)}
-.cal{display:grid;grid-template-columns:minmax(11em,1.6fr) repeat(9,minmax(0,1fr));gap:4px;margin-top:24px;font-size:14px}
-.cal .h{font-weight:800;text-align:center;padding:4px 0}
-.cal .n{font-weight:600;align-self:center;padding-right:8px}
-.cal .c{height:34px;border-radius:6px;background:var(--card);border:1px solid var(--line)}
-.cal .c.ok{background:var(--blossom);border-color:transparent}
-.cal .c.best{background:var(--apricot);border-color:transparent}
-.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px;font-size:14px}
-.legend i{display:inline-block;width:16px;height:16px;border-radius:4px;vertical-align:-3px;margin-right:6px}
-.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 40px;margin-top:28px}
-.why div{border-top:3px solid var(--apricot);padding-top:12px}
-.why h3{font-size:22px;margin-bottom:4px}
+:focus-visible{outline:3px solid var(--apricot);outline-offset:2px}
+.hero{position:relative;min-height:min(86svh,800px);display:flex;align-items:flex-end;color:#fff;background:#1d3550}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgb(8 20 34/.05) 30%,rgb(8 20 34/.78) 100%)}
+.hero .copy{position:relative;z-index:1;width:100%;padding:0 max(5vw,16px) clamp(28px,5vw,56px)}
+.hero h1{font-size:clamp(42px,6vw,76px);max-width:12em}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:44ch;color:#f1f5f8}
+.hero .row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:24px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:15px;font-weight:600}
+.hero .facts span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--apricot);margin-right:8px;vertical-align:2px}
+.credit{position:absolute;z-index:1;right:10px;top:10px;font-size:12px;color:#fff;opacity:.8;text-shadow:0 1px 3px #000}
+.trips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:30px}
+.trip{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.trip.star{border:2px solid var(--apricot)}
+.trip figure{margin:0;position:relative;aspect-ratio:3/2}
+.trip figure img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:14px;top:14px;background:var(--apricot);color:#1d1006;font-weight:800;font-size:13px;padding:4px 12px;border-radius:999px}
+.trip .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.who{color:var(--soft);font-size:15px;margin:0}
+.facts3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line);padding:10px 0;font-size:14px;color:var(--soft)}
+.facts3 b{display:block;color:var(--ink);font-size:16px}
+.trip ul{margin:0;padding-left:1.1em}
+.trip li{margin-bottom:4px}
+details summary{cursor:pointer;font-weight:800;color:var(--apricot-ink);padding:6px 0}
+details ol{margin:6px 0 0;padding-left:1.4em;font-size:15px}
+.price{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin-top:auto;padding-top:6px}
+.price strong{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:36px;line-height:1;color:var(--apricot-ink);white-space:nowrap}
+.price small{display:block;color:var(--soft);font-size:14px;white-space:nowrap}
+.private{margin-top:22px;font-size:16px}
+.when{background:var(--ice)}
+.when .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.when figure{margin:0;border-radius:20px;overflow:hidden;position:relative}
+.when figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.seasons{display:grid;gap:18px;margin-top:22px}
+.season{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;border-top:1px solid var(--line);padding-top:14px}
+.season b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:22px;line-height:1.1}
+.season span{display:block;color:var(--soft);font-size:14px}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.why figure{margin:0;border-radius:20px;overflow:hidden;position:relative}
+.why figure img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;margin-top:22px}
+.points h3{font-size:21px;margin-bottom:2px}
+.points p{font-size:15px}
+.figcap{position:absolute;right:8px;bottom:6px;font-size:12px;color:#fff;text-shadow:0 1px 3px #000}
 .plan-band{background:var(--lapis);color:#fff}
 .plan-band .lede{color:#cfe1ee}
-.plan{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;margin-top:26px;align-items:start}
-.panel{background:var(--card);color:var(--ink);border-radius:18px;padding:22px}
-.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
-.form label{display:grid;gap:4px;font-size:14px;font-weight:600}
-.form .full{grid-column:1/-1}
-.addons{display:grid;gap:6px}
-.addons label{display:flex;gap:10px;align-items:center;font-weight:400;font-size:15px;min-height:36px}
-.addons input{min-height:0;width:20px;height:20px;accent-color:var(--apricot)}
-.total{position:sticky;top:84px}
-.total .big{font-family:"DM Serif Display",Georgia,serif;font-size:clamp(44px,6vw,64px);line-height:1;color:var(--apricot-ink)}
+.plan{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px;margin-top:26px;align-items:start}
+.panel{background:var(--card);color:var(--ink);border-radius:20px;padding:24px}
+.q{margin-bottom:18px}
+.q>div:first-child{font-weight:800;font-size:15px;margin-bottom:8px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{flex:1 1 auto;min-height:46px;padding:8px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Mulish,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--lapis);border-color:var(--lapis);color:#fff}
+.step{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;overflow:hidden}
+.step button{width:46px;height:46px;border:0;background:var(--ice);color:var(--ink);font:800 20px Mulish,sans-serif;cursor:pointer}
+.step output{min-width:3em;text-align:center;font-weight:800;font-size:18px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px;border-top:1px solid var(--line);padding-top:18px}
+.fields label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.fields .full{grid-column:1/-1}
+input,select,textarea{font:16px Mulish,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;min-height:46px;padding:8px 12px;width:100%}
+textarea{min-height:90px;resize:vertical}
+.total{position:sticky;top:76px}
+.total .big{font-family:"DM Serif Display",Georgia,serif;font-size:clamp(46px,6vw,66px);line-height:1;color:var(--apricot-ink)}
 .total table{width:100%;border-collapse:collapse;font-size:15px;margin:14px 0}
-.total td{padding:6px 0;border-bottom:1px solid var(--line)}
+.total td{padding:7px 0;border-bottom:1px solid var(--line)}
 .total td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.err{color:#c0392b;font-size:14px;min-height:1.2em}
+.err{color:#c0392b;font-size:14px;min-height:1.3em;margin:8px 0}
 .out{display:none;margin-top:14px;background:var(--ice);border-radius:12px;padding:14px}
 .out pre{white-space:pre-wrap;font:14px/1.5 Mulish,sans-serif;margin:0 0 10px}
-.ess{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 36px;margin-top:26px}
-.ess h3{font-size:21px;margin-bottom:4px}
-.ess p{font-size:15px}
-.faq{max-width:860px;margin-top:20px}
-.faq details{border-bottom:1px solid var(--line);padding:4px 0}
-.faq summary{cursor:pointer;font-weight:800;font-size:17px;min-height:48px;display:flex;align-items:center}
-.faq p{padding-bottom:12px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.ess{display:grid;gap:16px;margin-top:18px}
+.ess h3{font-size:20px}
+.ess p{font-size:15px;margin-top:2px}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{color:var(--ink);font-size:17px;min-height:44px;display:flex;align-items:center}
+.faq p{font-size:15px;padding-bottom:10px}
 footer{background:var(--lapis);color:#dce9f2;font-size:15px}
-footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px}
+footer .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 footer b{color:#fff;display:block;margin-bottom:4px}
 .note{font-size:13px;opacity:.85;margin-top:24px;border-top:1px solid rgb(255 255 255/.2);padding-top:14px}
-@media(max-width:900px){.plan{grid-template-columns:minmax(0,1fr)}.total{position:static}}
-@media(max-width:600px){.hero{min-height:0}.facts{margin-top:52vw;grid-template-columns:repeat(2,minmax(0,1fr))}.facts b{font-size:19px}.facts span{font-size:13px}.form{grid-template-columns:minmax(0,1fr)}.cal{grid-template-columns:minmax(7.5em,1.4fr) repeat(9,minmax(0,1fr));font-size:13px}.cal .h{font-size:12px}.meta{grid-template-columns:repeat(3,minmax(0,1fr));font-size:13px}nav.top .links{width:100%;overflow-x:auto;flex-wrap:nowrap}nav.top .links a{flex:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#jeep{animation:none!important}}
-#jeep{animation:drive 14s ease-in-out infinite alternate}
-@keyframes drive{from{transform:translate(0,0)}to{transform:translate(-260px,34px)}}
+.note a{color:#fff}
+@media(max-width:980px){.trips{grid-template-columns:minmax(0,1fr);max-width:620px}.plan{grid-template-columns:minmax(0,1fr)}.total{position:static}}
+@media(max-width:760px){.when .grid,.why,.two{grid-template-columns:minmax(0,1fr)}footer .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.hero{min-height:88svh}.points,.fields{grid-template-columns:minmax(0,1fr)}nav.top .links{width:100%;gap:4px 16px}.season{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <nav class="top" aria-label="Main">
-  <a class="brand" href="#top"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#e9782f"/><path d="M4 19l6-8 4 5 3-3 5 6z" fill="#fff"/></svg>Apricot Road</a>
-  <div class="links"><a href="#packages">Packages</a><a href="#seasons">Seasons</a><a href="#why">Why us</a><a href="#plan">Price a trip</a><a href="#essentials">Before you go</a><a href="#faq">FAQ</a></div>
+  <a class="brand" href="#top">Apricot Road</a>
+  <div class="links"><a href="#trips">Trips</a><a href="#when">When to go</a><a href="#plan">Price a trip</a><a href="#faq">FAQ</a></div>
 </nav>
 
 <header class="hero" id="top">
-  <svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
-      <linearGradient id="fieldg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--field2)"/><stop offset="1" stop-color="var(--field)"/></linearGradient>
-      <g id="poplar"><path d="M0 0c-7 14-8 40-5 62h10c3-22 2-48-5-62z" fill="var(--field)"/><path d="M0 0c4 16 5 40 3 62h2c3-22 2-48-5-62z" fill="var(--field2)"/></g>
-      <g id="bloom"><rect x="-2" y="6" width="4" height="16" fill="var(--rocksh)"/><circle r="14" fill="var(--blossom)"/><circle cx="-6" cy="-4" r="8" fill="#fff" opacity=".45"/></g>
-    </defs>
-    <rect width="1600" height="900" fill="url(#sky)"/>
-    <circle cx="1310" cy="170" r="46" fill="var(--snow)" opacity=".9"/>
-    <path d="M0 520L180 380 300 450 470 330 640 470 760 420 900 470 1600 470 1600 900 0 900z" fill="var(--far)"/>
-    <path d="M1240 330L1300 290 1560 560H1200z" fill="var(--rocksh)"/>
-    <path d="M1100 200L720 640H1100z" fill="var(--rock)"/>
-    <path d="M1100 200L1100 640H1520z" fill="var(--rocksh)"/>
-    <path d="M1100 200L1000 316 1030 304 1052 336 1078 300 1100 326z" fill="var(--snow)"/>
-    <path d="M1100 200L1100 326 1128 352 1150 318 1186 334z" fill="var(--snowsh)"/>
-    <path d="M1300 290L1270 330 1290 324 1306 342 1330 322z" fill="var(--snow)"/>
-    <path d="M0 640L260 520 420 590 600 500 820 600 1000 560 1240 640 1600 580 1600 900 0 900z" fill="var(--ridge)"/>
-    <g transform="translate(940 478) scale(1.3)"><path d="M0 60V18l22-14 22 14v42z" fill="#f3ead8"/><path d="M22 4l22 14v42H22z" fill="#d9ccb3"/><rect x="-26" y="30" width="30" height="30" fill="#efe4cf"/><rect x="8" y="26" width="10" height="8" fill="#5b3b28"/><rect x="28" y="26" width="10" height="8" fill="#5b3b28"/><rect x="-4" y="0" width="52" height="6" fill="#6b4a33"/></g>
-    <path d="M0 700C300 650 520 720 800 680S1300 640 1600 690V900H0z" fill="url(#fieldg)"/>
-    <g id="trees"></g>
-    <path d="M1600 760C1300 740 1100 800 900 790S520 760 300 830 60 880 0 900H140C360 860 560 820 900 830S1320 790 1600 800z" fill="var(--road)"/>
-    <g id="jeep"><g transform="translate(1180 762)"><rect x="0" y="0" width="70" height="26" rx="4" fill="#1f6aa8"/><rect x="14" y="-16" width="40" height="18" rx="3" fill="#1f6aa8"/><rect x="20" y="-12" width="12" height="10" fill="#cfe7f5"/><rect x="36" y="-12" width="12" height="10" fill="#cfe7f5"/><circle cx="16" cy="28" r="9" fill="#222"/><circle cx="56" cy="28" r="9" fill="#222"/><rect x="0" y="0" width="70" height="5" fill="#2f85c8"/></g></g>
-  </svg>
+  <img src="img/hero.jpg" alt="Rakaposhi's snow-covered peak above the autumn poplars of the Hunza valley">
+  <span class="credit">Rakaposhi from Hunza</span>
   <div class="copy">
     <h1>Hunza, Skardu and K2, from the UK</h1>
-    <p>Small-group and private journeys through Gilgit-Baltistan. We fly you over the long road to Skardu, put you up in palace hotels and time each trip to apricot blossom, summer passes or autumn gold.</p>
-    <div class="ctas"><a class="btn pri" href="#packages">See the 8 packages</a><a class="btn ghost" href="#plan">Price a trip</a></div>
-  </div>
-  <div class="facts">
-    <div><b>10 people</b><span>Our group size limit</span></div>
-    <div><b>LHR · MAN · BHX</b><span>Prices with or without UK flights</span></div>
-    <div><b>Flight north included</b><span>Islamabad to Skardu or Gilgit</span></div>
-    <div><b>March to November</b><span>Blossom, summer and autumn departures</span></div>
+    <p>Three small-group journeys through Gilgit-Baltistan, with flights from Heathrow and Manchester included if you want them.</p>
+    <div class="row">
+      <a class="btn pri" href="#trips">Choose your trip</a>
+      <div class="facts"><span>Groups of 10 or fewer</span><span>Flight north included</span><span>Palace and fort hotels</span></div>
+    </div>
   </div>
 </header>
 
 <main>
-<section class="band" id="packages"><div class="wrap">
-  <h2>Eight ways into the Karakoram</h2>
-  <p class="lede">Every package shows its grade, highest point and best months, with prices both land only and with return flights from London.</p>
-  <div class="filters" role="group" aria-label="Filter packages">
-    <div><div style="font-size:14px;font-weight:600;margin-bottom:4px">Style</div><div class="chips" id="styles"></div></div>
-    <label for="fMonth">Travel month<select id="fMonth"><option value="">Any month</option></select></label>
-    <label for="fLen">Length<select id="fLen"><option value="99">Any length</option><option value="10">Up to 10 days</option><option value="14">Up to 14 days</option></select></label>
+<section class="band" id="trips"><div class="wrap">
+  <h2>Three trips. Pick by how long you have.</h2>
+  <p class="lede">Each trip is the best version of what UK operators sell, at one clear price with or without flights.</p>
+  <div class="trips" id="tripList"></div>
+  <p class="private"><b>Want your own dates?</b> Any trip can run privately for 2 or more people. Ask in the form below.</p>
+</div></section>
+
+<section class="band when" id="when"><div class="wrap grid">
+  <figure><img src="img/autumn.jpg" alt="Golden poplars and orange apricot trees in Hunza in autumn" loading="lazy"><span class="figcap">Hunza in late October</span></figure>
+  <div>
+    <h2>When to go</h2>
+    <p class="lede">The region is open from April to early November. Each season looks completely different.</p>
+    <div class="seasons">
+      <div class="season"><div><b>Spring</b><span>April</span></div><p>Apricot and cherry blossom fill the Hunza terraces. Good for Hunza Highlights.</p></div>
+      <div class="season"><div><b>Summer</b><span>June to August</span></div><p>Every road and pass is open, Deosai is in flower, and it's the only window for the K2 trek.</p></div>
+      <div class="season"><div><b>Autumn</b><span>October</span></div><p>Poplars turn gold under fresh snow on the peaks. Clear skies, and our favourite month for photographs.</p></div>
+    </div>
   </div>
-  <p class="count" id="count" aria-live="polite"></p>
-  <div class="grid" id="cards"></div>
 </div></section>
 
-<section class="band cal-band" id="seasons"><div class="wrap">
-  <h2>When each trip is at its best</h2>
-  <p class="lede">Blossom peaks from late March to April. The high passes and Deosai open from June, and the poplars turn gold from mid-October. Winter closes most of the region.</p>
-  <div class="scroll"><div class="cal" id="cal"></div></div>
-  <div class="legend"><span><i style="background:var(--apricot)"></i>Best month</span><span><i style="background:var(--blossom)"></i>Runs this month</span><span><i style="background:var(--card);border:1px solid var(--line)"></i>No departures</span></div>
-</div></section>
-
-<section class="band" id="why"><div class="wrap">
-  <h2>The best of each UK operator, in one trip</h2>
-  <p class="lede">We read the Gilgit-Baltistan trips UK companies sell, kept what works and fixed what doesn't.</p>
-  <div class="why">
-    <div><h3>One clear price</h3><p>Every trip has a land-only price and a price with flights from Heathrow, Manchester or Birmingham, so you see the full cost before you enquire.</p></div>
-    <div><h3>Fly over the long road</h3><p>The Islamabad to Skardu or Gilgit flight is included, which saves up to two days on the road. If weather grounds the flight, we have a road plan ready on the Babusar route.</p></div>
-    <div><h3>Groups of ten or fewer</h3><p>Some groups run to 25. Ours are capped at 10, so everyone fits in two jeeps and in a village home.</p></div>
-    <div><h3>Palaces and forts</h3><p>Where the route allows, you stay in restored heritage hotels at Khaplu and Shigar, and in Karimabad hotels with Rakaposhi views.</p></div>
-    <div><h3>Seasons, not just summer</h3><p>Most UK operators sell only summer. We also run cherry and apricot blossom tours, autumn photography trips and Shandur Polo Festival dates.</p></div>
-    <div><h3>Culture and trekking together</h3><p>Add a Fairy Meadows walk to a culture tour, or add Hunza to a K2 trek. Every trip has local guides from Hunza and Baltistan.</p></div>
+<section class="band"><div class="wrap why">
+  <figure><img src="img/shigar.jpg" alt="The timber and stone courtyard of Shigar Fort, a heritage hotel in Baltistan" loading="lazy"><span class="figcap">Shigar Fort, Baltistan</span></figure>
+  <div>
+    <h2>Why travel with us</h2>
+    <div class="points">
+      <div><h3>One clear price</h3><p>Every trip has a price with UK flights and one without, so you see the full cost before you enquire.</p></div>
+      <div><h3>Fly over the long road</h3><p>The flight from Islamabad to Skardu or Gilgit is included, which saves up to two days of driving.</p></div>
+      <div><h3>Small groups</h3><p>Ten people at most, so everyone fits in two jeeps and at one family's table.</p></div>
+      <div><h3>Stay somewhere special</h3><p>Restored forts and palaces at Shigar and Khaplu, and Karimabad rooms that look out on Rakaposhi.</p></div>
+    </div>
   </div>
 </div></section>
 
 <section class="band plan-band" id="plan"><div class="wrap">
   <h2>Price your trip</h2>
-  <p class="lede">Choose a package, your airport and your room. The total updates as you go. Then send us your dates.</p>
+  <p class="lede">Four quick choices. Then send us your dates.</p>
   <div class="plan">
     <form class="panel" id="enq" novalidate>
-      <div class="form">
-        <label class="full" for="pPkg">Package<select id="pPkg"></select></label>
-        <label for="pAir">Flying from<select id="pAir"><option value="0">Land only (own flights)</option><option value="750">London Heathrow</option><option value="790">Manchester</option><option value="820">Birmingham</option></select></label>
-        <label for="pPax">Travellers<select id="pPax"></select></label>
-        <label for="pRoom">Rooms<select id="pRoom"><option value="0">Sharing a twin or double</option><option value="1">Own room each</option></select></label>
-        <label for="pDays" id="daysWrap">Days (private trips)<input id="pDays" type="number" min="7" max="30" value="10" inputmode="numeric"></label>
-        <div class="full"><div style="font-size:14px;font-weight:600;margin-bottom:4px">Add-ons, per person</div><div class="addons" id="addons"></div></div>
-        <label for="pName">Your name<input id="pName" autocomplete="name"></label>
-        <label for="pMail">Email<input id="pMail" type="email" autocomplete="email"></label>
-        <label for="pWhen">Preferred month<select id="pWhen"></select></label>
-        <label for="pTel">Phone (optional)<input id="pTel" type="tel" autocomplete="tel"></label>
-        <label class="full" for="pMsg">Anything we should know?<textarea id="pMsg" placeholder="Fitness, dietary needs, celebrations, extra nights in Lahore…"></textarea></label>
+      <div class="q"><div>Trip</div><div class="seg" id="sTrip"></div></div>
+      <div class="q"><div>Flights</div><div class="seg" id="sAir"></div></div>
+      <div class="q" style="display:flex;flex-wrap:wrap;gap:18px 32px">
+        <div><div style="font-weight:800;font-size:15px;margin-bottom:8px">Travellers</div><div class="step"><button type="button" id="minus" aria-label="Fewer travellers">−</button><output id="pax">2</output><button type="button" id="plus" aria-label="More travellers">+</button></div></div>
+        <div style="flex:1"><div style="font-weight:800;font-size:15px;margin-bottom:8px">Rooms</div><div class="seg" id="sRoom"></div></div>
+      </div>
+      <div class="fields">
+        <label for="fName">Your name<input id="fName" autocomplete="name"></label>
+        <label for="fMail">Email<input id="fMail" type="email" autocomplete="email"></label>
+        <label class="full" for="fWhen">When would you like to go?<select id="fWhen"><option>Flexible</option><option>April 2027</option><option>May 2027</option><option>June 2027</option><option>July 2027</option><option>August 2027</option><option>September 2027</option><option>October 2027</option><option>Private trip, my own dates</option></select></label>
+        <label class="full" for="fMsg">Anything we should know? (optional)<textarea id="fMsg"></textarea></label>
       </div>
       <p class="err" id="err" role="alert"></p>
       <button class="btn pri" type="submit">Prepare my enquiry</button>
@@ -235,148 +205,100 @@ footer b{color:#fff;display:block;margin-bottom:4px}
       <div class="big" id="tot">£0</div>
       <div id="pp" style="color:var(--soft)"></div>
       <table id="lines"></table>
-      <p style="font-size:14px;color:var(--soft)">Includes guiding, ground transport, the domestic flight, listed meals, hotels and permits. Excludes visa, travel insurance, tips and drinks.</p>
+      <p style="font-size:14px;color:var(--soft)">Includes guiding, transport, the flight north, hotels, most meals and permits. Excludes visa, insurance and tips.</p>
     </aside>
   </div>
 </div></section>
 
-<section class="band" id="essentials"><div class="wrap">
-  <h2>Before you go</h2>
-  <div class="ess">
-    <div><h3>Visa</h3><p>British passport holders need a visa or an online entry approval for Pakistan before they travel. Apply through Pakistan's official online visa portal and allow several weeks. We send the letters and itinerary you'll need.</p></div>
-    <div><h3>FCDO travel advice</h3><p>The FCDO advises against travel to some parts of Pakistan, including stretches of the Karakoram Highway south of Gilgit. Our routes fly north or use the Babusar road. Read gov.uk/foreign-travel-advice/pakistan before you book, and again before you go.</p></div>
-    <div><h3>Insurance</h3><p>Insurance is required on every trip. It must cover the altitude you'll reach (up to 5,100 m on K2) and helicopter evacuation, and stay valid under current FCDO advice. Some standard policies don't.</p></div>
-    <div><h3>Altitude</h3><p>Khunjerab Pass is 4,693 m and Deosai is about 4,100 m, but on these trips you only pass through. Treks sleep high, so we build in acclimatisation days and our guides carry oximeters.</p></div>
-    <div><h3>Getting there</h3><p>Return economy fares to Islamabad are about £650 to £950 via Istanbul, Doha, Dubai or Abu Dhabi, plus direct flights when they run. Flight-inclusive prices use a mid-range fare.</p></div>
-    <div><h3>Customs and dress</h3><p>Gilgit-Baltistan is conservative and very hospitable. Wear loose clothes that cover shoulders and knees. Women bring a light scarf for mosques. Ask before photographing people.</p></div>
+<section class="band" id="faq"><div class="wrap two">
+  <div>
+    <h2>Before you go</h2>
+    <div class="ess">
+      <div><h3>Visa</h3><p>British passport holders need a visa or online entry approval for Pakistan. Apply on Pakistan's official visa portal a few weeks ahead. We send the letters you'll need.</p></div>
+      <div><h3>Travel advice</h3><p>The FCDO advises against travel to some parts of Pakistan, including stretches of the Karakoram Highway south of Gilgit. We fly north to avoid them. Check gov.uk/foreign-travel-advice/pakistan before you book.</p></div>
+      <div><h3>Insurance</h3><p>Required on every trip. It must cover your highest altitude and helicopter evacuation.</p></div>
+    </div>
   </div>
-</div></section>
-
-<section class="band cal-band" id="faq"><div class="wrap">
-  <h2>Questions UK travellers ask</h2>
   <div class="faq">
-    <details><summary>Is Gilgit-Baltistan safe to visit?</summary><p>Hunza and Baltistan are among the most visited parts of Pakistan, and local people are known for their hospitality. Our routes follow current FCDO advice and change when it changes. You'll get a safety briefing before travel, and a 24-hour UK contact number while you're away.</p></details>
-    <details><summary>What if the Skardu or Gilgit flight is cancelled?</summary><p>Mountain flights often wait for clear weather. We keep spare time in each itinerary, and in summer we drive the Babusar Pass route if a flight is lost. We cover the extra road costs.</p></details>
-    <details><summary>How fit do I need to be?</summary><p>Easy trips involve short walks of up to 2 hours. Moderate trips include day walks of 4 to 6 hours, such as the walk to Fairy Meadows. The K2 trek means 6 to 8 hours a day on glacier moraine for two weeks, so you need trekking experience.</p></details>
-    <details><summary>Can I travel solo?</summary><p>Yes. Many of our guests are solo travellers. You can share a room with another guest of the same sex for no extra cost, or pay the single supplement shown in the price tool.</p></details>
-    <details><summary>Do you run private trips for families?</summary><p>Yes. The tailor-made option starts at £195 a day per person for two people, with a private guide, driver and vehicle. Children are welcome on all the easy trips.</p></details>
-    <details><summary>How much is the deposit?</summary><p>The deposit is 25% when you book, and the balance is due 10 weeks before departure. Small-group trips run once 4 people have booked, and we confirm this 10 weeks before departure.</p></details>
+    <h2>Questions</h2>
+    <details><summary>Is it safe?</summary><p>Hunza and Baltistan are known for their hospitality and see many visitors each year. Our routes follow current FCDO advice, and you have a 24-hour UK contact while you travel.</p></details>
+    <details><summary>What if the mountain flight is cancelled?</summary><p>Flights to Skardu and Gilgit wait for clear weather. Each itinerary has spare time, and in summer we drive the Babusar Pass instead, at our cost.</p></details>
+    <details><summary>How fit do I need to be?</summary><p>Hunza Highlights and Best of Gilgit-Baltistan have walks of up to 3 hours. K2 Base Camp means 6 to 8 hours a day on glacier for two weeks and needs trekking experience.</p></details>
+    <details><summary>Can I travel solo?</summary><p>Yes. Share a room with another guest at no extra cost, or choose your own room in the price tool.</p></details>
+    <details><summary>How do I book?</summary><p>A 25% deposit secures your place, and the balance is due 10 weeks before you travel.</p></details>
   </div>
 </div></section>
 </main>
 
 <footer class="band"><div class="wrap">
   <div class="cols">
-    <div><b>Apricot Road Journeys</b>Small-group and tailor-made travel in Gilgit-Baltistan, Pakistan.</div>
-    <div><b>Talk to us</b>Phone 0161 496 0718<br>hello@apricotroad.example<br>Monday to Friday, 9am to 6pm</div>
-    <div><b>Plan</b><a href="#packages">All packages</a><br><a href="#plan">Price a trip</a><br><a href="#essentials">Before you go</a></div>
+    <div><b>Apricot Road Journeys</b>Small-group travel in Gilgit-Baltistan, Pakistan.</div>
+    <div><b>Talk to us</b>Phone 0161 496 0718<br>hello@apricotroad.example</div>
+    <div><b>Plan</b><a href="#trips">The three trips</a><br><a href="#plan">Price a trip</a></div>
   </div>
-  <p class="note">This is a concept website. The company, phone number, email, prices and itineraries are samples based on a December 2026 review of UK operators' published Gilgit-Baltistan trips. Nothing here is a live offer.</p>
+  <p class="note">This is a concept website. The company, contact details, prices and itineraries are samples based on a December 2026 review of UK operators' Gilgit-Baltistan trips. Nothing here is a live offer.<br>
+  Photos from Wikimedia Commons, licensed CC BY-SA 4.0: Rakaposhi from Hunza by Wasif Mehmood Arain; Passu Cones by Musab243; Deosai Plains by Syed Muhammad Zain; K2 from Concordia by Sallahuddin shah; Autumn in Hunza Valley by Ghezwan274; Shigar Fort by Furqanlw. Resized from the originals.</p>
 </div></footer>
 
 <script>
 {
-const M=['Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov'];
-const P=[
-{id:'blossom',name:'Hunza Blossom Escape',style:'Culture',tag:'Spring blossom',days:9,grade:'Easy',top:'4,693 m',land:1795,single:380,months:[3,4],best:[4],
- route:['Islamabad','Gilgit','Karimabad','Passu','Khunjerab'],
- hi:['Apricot and cherry blossom across Karimabad terraces','Baltit and Altit forts with a local historian','Hussaini suspension bridge and the Passu Cones'],
- it:['Arrive Islamabad, evening welcome dinner','Fly to Gilgit, then drive to Karimabad via the Rakaposhi viewpoint','Baltit Fort, Altit Fort and the old Ganish village','Attabad Lake by boat, Hussaini bridge and Passu','Khunjerab Pass on the China border (4,693 m), if open','Nagar Valley and Hopar Glacier','Sunrise at Duikar, blossom walk and a cooking class with a Hunza family','Drive to Gilgit and fly to Islamabad','Fly home']},
-{id:'kkh',name:'Karakoram Highway Classic',style:'Culture',tag:'Most popular',days:12,grade:'Easy to moderate',top:'4,693 m',land:2395,single:495,months:[5,6,7,8,9,10],best:[5,6,9,10],
- route:['Islamabad','Gilgit','Naltar','Hunza','Khunjerab'],
- hi:['Three nights in Karimabad with Rakaposhi views','Naltar Valley lakes and pine forest','Gulmit and Passu villages in Upper Hunza'],
- it:['Arrive Islamabad: Faisal Mosque and Lok Virsa Museum','Fly to Gilgit, then the Kargah Buddha','Naltar Valley jeep trip and lake walk','Drive the KKH to Karimabad','Baltit and Altit forts','Hopar Glacier and Nagar villages','Attabad Lake to Gulmit','Passu Cones, Borith Lake walk','Khunjerab Pass and the national park','Return to Gilgit','Fly to Islamabad, then a Taxila day trip','Fly home']},
-{id:'baltistan',name:'Baltistan Forts and Deosai',style:'Culture',tag:'Palace stays',days:11,grade:'Easy',top:'about 4,100 m',land:2595,single:620,months:[6,7,8,9],best:[7,8],
- route:['Islamabad','Skardu','Shigar','Khaplu','Deosai'],
- hi:['Two nights each in the restored Shigar Fort and Khaplu Palace','Deosai, the high plateau of wildflowers and bears','Katpana cold desert at sunset'],
- it:['Arrive Islamabad','Fly to Skardu, then the Manthal Buddha Rock','Drive to Shigar Fort, then the Amburiq Mosque','Shigar village walk and the Blind Lake','Drive to Khaplu along the Shyok River','Khaplu Palace, the Chaqchan Mosque and the Thoqsi Khar viewpoint','Hushe Valley day trip with views of Masherbrum','Return to Skardu via Katpana desert','Deosai Plateau and Sheosar Lake (about 4,100 m)','Fly to Islamabad','Fly home']},
-{id:'grand',name:'Grand Gilgit-Baltistan',style:'Culture',tag:'The full journey',days:16,grade:'Moderate',top:'4,693 m',land:3295,single:780,months:[5,6,7,8,9,10],best:[6,9],
- route:['Skardu','Khaplu','Deosai','Fairy Meadows','Hunza'],
- hi:['Baltistan palaces and Hunza forts on one trip','Two nights at Fairy Meadows under Nanga Parbat','Khunjerab Pass and Upper Hunza'],
- it:['Arrive Islamabad','Fly to Skardu','Shigar Fort','Khaplu Palace (2 nights)','Hushe Valley','Deosai Plateau to Skardu','Drive the Indus gorge, then jeep and walk to Fairy Meadows','Walk to Beyal and the Nanga Parbat viewpoint','Walk down, then drive to Karimabad','Baltit and Altit forts','Hopar Glacier','Attabad Lake and Passu','Khunjerab Pass','Drive to Gilgit','Fly to Islamabad','Fly home']},
-{id:'fairy',name:'Fairy Meadows and Nanga Parbat',style:'Trekking',tag:'Walking',days:10,grade:'Moderate',top:'about 3,970 m',land:1995,single:410,months:[6,7,8,9],best:[7,8],
- route:['Islamabad','Gilgit','Fairy Meadows','Beyal','Hunza'],
- hi:['Wake up to the north face of Nanga Parbat (8,126 m)','A day walk to the Nanga Parbat base camp viewpoint','Easier days in Hunza to finish'],
- it:['Arrive Islamabad','Fly to Gilgit','Jeep to Tato, then walk 3 hours to Fairy Meadows (3,300 m)','Walk to Beyal camp','Nanga Parbat base camp viewpoint, a 7-hour round trip','Walk down, then drive to Karimabad','Baltit Fort and a Hunza village lunch','Attabad Lake and Passu','Drive to Gilgit and fly to Islamabad','Fly home']},
-{id:'k2',name:'K2 Base Camp and Concordia',style:'Trekking',tag:'Expedition',days:22,grade:'Strenuous',top:'about 5,100 m',land:3195,single:540,months:[6,7,8],best:[7],
- route:['Skardu','Askole','Paiju','Concordia','K2 BC'],
- hi:['Concordia, where four 8,000 m peaks come into view','A night at Broad Peak base camp for a real visit to K2 base camp','Option to cross the Gondogoro La (5,585 m) with fixed ropes'],
- it:['Arrive Islamabad','Fly to Skardu','Kit check and permits','Jeep to Askole (3,000 m)','Trek to Jhola','Trek to Paiju','Rest and acclimatise at Paiju','Trek to Khoburtse','Trek to Urdukas','Trek to Goro II','Trek to Concordia (4,600 m)','Rest day at Concordia','To Broad Peak base camp','To K2 base camp and back','Spare weather day','Back to Goro II','To Urdukas','To Paiju','To Askole','Jeep to Skardu','Fly to Islamabad','Fly home']},
-{id:'autumn',name:'Autumn Gold Photography',style:'Photography',tag:'Autumn colour',days:10,grade:'Easy',top:'about 3,000 m',land:2195,single:440,months:[10,11],best:[10],
- route:['Islamabad','Skardu','Khaplu','Hunza','Passu'],
- hi:['Golden poplars and red apricot leaves at peak colour','Sunrise and blue-hour shoots led by a photographer guide','Small groups of 8, with time for each shot'],
- it:['Arrive Islamabad','Fly to Skardu, then shoot sunset at Katpana','Shigar Fort and its orchards','Khaplu Palace and the Shyok valley','Drive to Gilgit along the Indus','Karimabad: Duikar sunrise and the forts','Nagar orchards and Hopar','Gulmit, Passu and Borith Lake','Drive to Gilgit and fly to Islamabad','Fly home']},
-{id:'private',name:'Private Tailor-made',style:'Private',tag:'Your dates',days:10,grade:'Any',top:'Your choice',land:0,perDay:195,single:45,months:[3,4,5,6,7,8,9,10,11],best:[4,6,9,10],
- route:['Islamabad','Your route','Hunza','Skardu','Home'],
- hi:['A private guide, driver and vehicle','Any mix of the trips above, with Lahore or Chitral added','Built for families, honeymoons and special interests'],
- it:['Tell us your dates and interests','We send a draft route within 3 working days','Adjust it until it suits you','Price from £195 a day per person for two, including the flight north']}
-];
-const ADD=[{id:'hunza',n:'Extra night in Karimabad',p:120},{id:'polo',n:'Shandur Polo Festival, early July (3 days)',p:450},{id:'fm',n:'Fairy Meadows extension (3 days)',p:495},{id:'lahore',n:'Lahore old city (2 days)',p:395}];
+const T=[
+{id:'hunza',name:'Hunza Highlights',img:'img/hunza.jpg',alt:'The jagged Passu Cones above Upper Hunza',cap:'Passu Cones',days:9,grade:'Easy',best:'Apr, Jun–Oct',land:1795,single:380,
+ who:'For a first visit, or if you have a week and a half.',
+ hi:['Baltit and Altit forts above Karimabad','Attabad Lake, the Passu Cones and Hussaini bridge','Khunjerab Pass on the China border (4,693 m)'],
+ it:['Arrive Islamabad','Fly to Gilgit, then drive to Karimabad past the Rakaposhi viewpoint','Baltit Fort, Altit Fort and Ganish village','Attabad Lake, Hussaini bridge and Passu','Khunjerab Pass','Hopar Glacier in Nagar','Duikar sunrise and lunch with a Hunza family','Drive to Gilgit and fly to Islamabad','Fly home']},
+{id:'best',name:'Best of Gilgit-Baltistan',img:'img/baltistan.jpg',alt:'The wide Deosai plateau with a river and snowy peaks',cap:'Deosai Plateau',days:14,grade:'Easy to moderate',best:'Jun–Oct',land:2895,single:650,star:true,
+ who:'Hunza and Baltistan in one trip. Our most popular.',
+ hi:['Nights in Shigar Fort and Khaplu Palace','Deosai, the high plateau of wildflowers','Everything in Hunza Highlights, at a gentler pace'],
+ it:['Arrive Islamabad','Fly to Skardu','Shigar Fort','Drive to Khaplu along the Shyok River','Khaplu Palace and the Hushe Valley','Deosai Plateau, back to Skardu','Drive the Indus gorge to Gilgit','Drive to Karimabad past Rakaposhi','Baltit and Altit forts','Hopar Glacier and Nagar','Attabad Lake and Passu','Khunjerab Pass','Drive to Gilgit and fly to Islamabad','Fly home']},
+{id:'k2',name:'K2 Base Camp Trek',img:'img/k2.jpg',alt:'K2 rising above the Baltoro glacier at Concordia',cap:'K2 from Concordia',days:22,grade:'Strenuous',best:'Jun–Aug',land:3195,single:540,
+ who:'For experienced trekkers. The walk of a lifetime.',
+ hi:['Concordia, where four 8,000 m peaks meet','A night at Broad Peak base camp, then on to K2 base camp','Rest and spare-weather days built in'],
+ it:['Arrive Islamabad','Fly to Skardu','Kit check and permits','Jeep to Askole','Trek to Jhola','Trek to Paiju','Rest day at Paiju','Trek to Khoburtse','Trek to Urdukas','Trek to Goro II','Trek to Concordia (4,600 m)','Rest day at Concordia','To Broad Peak base camp','To K2 base camp (about 5,100 m) and back','Spare weather day','Back to Goro II','To Urdukas','To Paiju','To Askole','Jeep to Skardu','Fly to Islamabad','Fly home']}];
+const AIR=[{id:'none',n:'My own flights',p:0},{id:'lhr',n:'From Heathrow',p:750},{id:'man',n:'From Manchester',p:790}];
+const ROOM=[{id:'share',n:'Sharing'},{id:'own',n:'Own room each'}];
 const gbp=n=>'£'+Math.round(n).toLocaleString('en-GB');
 const $=id=>document.getElementById(id);
-const landOf=p=>p.perDay?p.perDay*(+$('pDays').value||10):p.land;
-const fromTxt=p=>p.perDay?gbp(p.perDay)+' a day':gbp(p.land);
+const st={trip:'best',air:'lhr',room:'share',pax:2};
 
-const styles=['All','Culture','Trekking','Photography','Private'];let style='All';
-$('styles').innerHTML=styles.map(s=>`<button type="button" class="chip" aria-pressed="${s==='All'}" data-s="${s}">${s}</button>`).join('');
-$('fMonth').innerHTML+=M.map((m,i)=>`<option value="${i+3}">${m}</option>`).join('');
-$('pWhen').innerHTML='<option>Flexible</option>'+M.map(m=>`<option>${m} 2027</option>`).join('');
-$('pPkg').innerHTML=P.map(p=>`<option value="${p.id}">${p.name} (${p.perDay?'7 days or more':p.days+' days'})</option>`).join('');
-$('pPax').innerHTML=[1,2,3,4,5,6,7,8,9,10].map(n=>`<option value="${n}"${n===2?' selected':''}>${n}</option>`).join('');
-$('addons').innerHTML=ADD.map(a=>`<label><input type="checkbox" id="a-${a.id}" value="${a.id}">${a.n} <span style="margin-left:auto;white-space:nowrap">+${gbp(a.p)}</span></label>`).join('');
+$('tripList').innerHTML=T.map(t=>`<article class="trip${t.star?' star':''}">
+  <figure><img src="${t.img}" alt="${t.alt}" loading="lazy">${t.star?'<span class="badge">Most popular</span>':''}<span class="figcap">${t.cap}</span></figure>
+  <div class="body"><h3>${t.name}</h3><p class="who">${t.who}</p>
+  <div class="facts3"><div><b>${t.days} days</b>Length</div><div><b>${t.grade}</b>Grade</div><div><b>${t.best}</b>Best</div></div>
+  <ul>${t.hi.map(h=>`<li>${h}</li>`).join('')}</ul>
+  <details><summary>Day by day</summary><ol>${t.it.map(d=>`<li>${d}</li>`).join('')}</ol></details>
+  <div class="price"><div><small>From, land only</small><strong>${gbp(t.land)}</strong></div><div style="text-align:right"><small>With Heathrow flights</small><b style="white-space:nowrap">${gbp(t.land+750)}</b></div></div>
+  <button class="btn ${t.star?'pri':'ghost'}" type="button" data-pick="${t.id}">Price this trip</button></div></article>`).join('');
 
-function card(p){
-  return `<article class="card"><div class="head"><span class="tag">${p.tag}</span><h3>${p.name}</h3>
-  <div class="route">${p.route.map(s=>`<span class="stop">${s}</span>`).join('')}</div></div>
-  <div class="body"><div class="meta"><div><b>${p.perDay?'7+':p.days} days</b>Length</div><div><b>${p.grade}</b>Grade</div><div><b>${p.top}</b>Highest</div></div>
-  <ul>${p.hi.map(h=>`<li>${h}</li>`).join('')}</ul>
-  <details class="days"><summary>Day by day</summary><ol>${p.it.map(d=>`<li>${d}</li>`).join('')}</ol></details>
-  <div class="price"><div><small>From, land only</small><br><strong>${fromTxt(p)}</strong></div><div style="text-align:right"><small>Best: ${p.best.map(m=>M[m-3]).join(', ')}</small><br><small>${p.perDay?'Flights quoted':'With LHR flights '+gbp(p.land+750)}</small></div></div>
-  <button class="btn pri" type="button" data-price="${p.id}">Price this trip</button></div></article>`;
-}
-function render(){
-  const m=+$('fMonth').value,len=+$('fLen').value;
-  const list=P.filter(p=>(style==='All'||p.style===style)&&(!m||p.months.includes(m))&&(p.perDay||p.days<=len));
-  $('cards').innerHTML=list.length?list.map(card).join(''):'<div class="empty">No trips match these filters. Try another month or a private trip, which runs from March to November.</div>';
-  $('count').textContent=`Showing ${list.length} of ${P.length} packages`;
-}
-$('styles').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;style=b.dataset.s;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));render()});
-$('fMonth').addEventListener('change',render);$('fLen').addEventListener('change',render);
-$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-price]');if(!b)return;$('pPkg').value=b.dataset.price;calc();$('plan').scrollIntoView()});
-
-$('cal').innerHTML='<div></div>'+M.map(m=>`<div class="h">${m}</div>`).join('')+P.map(p=>`<div class="n">${p.name}</div>`+M.map((m,i)=>{const k=i+3,c=p.best.includes(k)?'best':p.months.includes(k)?'ok':'';return `<div class="c ${c}" title="${p.name}: ${m} ${c==='best'?'best':c?'runs':'no departures'}"></div>`}).join('')).join('');
-
-function calc(){
-  const p=P.find(x=>x.id===$('pPkg').value),pax=+$('pPax').value,air=+$('pAir').value,own=$('pRoom').value==='1';
-  $('daysWrap').style.display=p.perDay?'':'none';
-  const days=Math.min(30,Math.max(7,+$('pDays').value||10));
-  const land=p.perDay?p.perDay*days:p.land,single=own?(p.perDay?p.single*days:p.single):0;
-  const ads=ADD.filter(a=>$('a-'+a.id).checked);
-  const rows=[[`${p.name}${p.perDay?`, ${days} days`:''} × ${pax}`,land*pax]];
-  if(air)rows.push([`Return flights from ${$('pAir').selectedOptions[0].text} × ${pax}`,air*pax]);
-  if(own)rows.push([`Single room supplement × ${pax}`,single*pax]);
-  ads.forEach(a=>rows.push([`${a.n} × ${pax}`,a.p*pax]));
-  const t=rows.reduce((s,r)=>s+r[1],0);
-  $('tot').textContent=gbp(t);$('pp').textContent=`${gbp(t/pax)} per person · ${pax} traveller${pax>1?'s':''}`;
+const seg=(el,items,key)=>{$(el).innerHTML=items.map(i=>`<button type="button" data-v="${i.id}" aria-pressed="${st[key]===i.id}">${i.n||i.name}</button>`).join('');
+  $(el).onclick=e=>{const b=e.target.closest('button');if(!b)return;st[key]=b.dataset.v;sync()}};
+function sync(){
+  seg('sTrip',T,'trip');seg('sAir',AIR,'air');seg('sRoom',ROOM,'room');
+  $('pax').textContent=st.pax;
+  const t=T.find(x=>x.id===st.trip),a=AIR.find(x=>x.id===st.air);
+  const rows=[[`${t.name} × ${st.pax}`,t.land*st.pax]];
+  if(a.p)rows.push([`Return flights from ${a.n.replace('From ','')} × ${st.pax}`,a.p*st.pax]);
+  if(st.room==='own')rows.push([`Own room supplement × ${st.pax}`,t.single*st.pax]);
+  const tot=rows.reduce((s,r)=>s+r[1],0);
+  $('tot').textContent=gbp(tot);$('pp').textContent=`${gbp(tot/st.pax)} per person`;
   $('lines').innerHTML=rows.map(r=>`<tr><td>${r[0]}</td><td>${gbp(r[1])}</td></tr>`).join('');
-  try{localStorage.setItem('ar-plan',JSON.stringify({pkg:p.id,air:$('pAir').value,pax,room:$('pRoom').value,days}))}catch(e){}
-  return {p,pax,t,rows,days};
+  try{localStorage.setItem('ar-plan2',JSON.stringify(st))}catch(e){}
+  return {t,rows,tot};
 }
-try{const s=JSON.parse(localStorage.getItem('ar-plan')||'null');if(s&&P.some(p=>p.id===s.pkg)){$('pPkg').value=s.pkg;$('pAir').value=s.air;$('pPax').value=s.pax;$('pRoom').value=s.room;$('pDays').value=s.days}else{$('pPkg').value='kkh';$('pAir').value='750'}}catch(e){$('pPkg').value='kkh';$('pAir').value='750'}
-$('enq').addEventListener('input',calc);$('enq').addEventListener('change',calc);
+try{Object.assign(st,JSON.parse(localStorage.getItem('ar-plan2')||'{}'))}catch(e){}
+if(!T.some(t=>t.id===st.trip))st.trip='best';
+$('minus').onclick=()=>{st.pax=Math.max(1,st.pax-1);sync()};
+$('plus').onclick=()=>{st.pax=Math.min(10,st.pax+1);sync()};
+$('tripList').addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(!b)return;st.trip=b.dataset.pick;sync();$('plan').scrollIntoView()});
 $('enq').addEventListener('submit',e=>{
-  e.preventDefault();const r=calc(),name=$('pName').value.trim(),mail=$('pMail').value.trim();
+  e.preventDefault();const r=sync(),name=$('fName').value.trim(),mail=$('fMail').value.trim();
   if(!name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)){$('err').textContent='Please add your name and a valid email address.';return}
   $('err').textContent='';
-  $('sum').textContent=`Enquiry for Apricot Road Journeys\nName: ${name}\nEmail: ${mail}${$('pTel').value.trim()?'\nPhone: '+$('pTel').value.trim():''}\nPackage: ${r.p.name}\nWhen: ${$('pWhen').value}\nTravellers: ${r.pax}, ${$('pRoom').selectedOptions[0].text}\n${r.rows.map(x=>`- ${x[0]}: ${gbp(x[1])}`).join('\n')}\nEstimated total: ${gbp(r.t)}${$('pMsg').value.trim()?'\nNotes: '+$('pMsg').value.trim():''}`;
+  $('sum').textContent=`Enquiry for Apricot Road Journeys\nName: ${name}\nEmail: ${mail}\nTrip: ${r.t.name}\nWhen: ${$('fWhen').value}\nTravellers: ${st.pax}, ${ROOM.find(x=>x.id===st.room).n.toLowerCase()}\n${r.rows.map(x=>`- ${x[0]}: ${gbp(x[1])}`).join('\n')}\nEstimated total: ${gbp(r.tot)}${$('fMsg').value.trim()?'\nNotes: '+$('fMsg').value.trim():''}`;
   $('out').style.display='block';$('copied').textContent='This concept site does not send messages. Copy your enquiry to keep it.';
 });
-$('copy').addEventListener('click',()=>{navigator.clipboard.writeText($('sum').textContent).then(()=>{$('copied').textContent='Copied.'},()=>{$('copied').textContent='Copy failed. Select the text above instead.'})});
-
-let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;let t='';
-for(let i=0;i<34;i++){const x=Math.round(rnd()*1600),y=Math.round(700+rnd()*55),k=(.7+rnd()*.7).toFixed(2);t+=i%3?`<use href="#bloom" transform="translate(${x} ${y}) scale(${k})"/>`:`<use href="#poplar" transform="translate(${x} ${y-60}) scale(${k})"/>`}
-document.getElementById('trees').innerHTML=t;
-render();calc();
+$('copy').onclick=()=>navigator.clipboard.writeText($('sum').textContent).then(()=>{$('copied').textContent='Copied.'},()=>{$('copied').textContent='Copy failed. Select the text above instead.'});
+sync();
 }
 </script>
 </body>

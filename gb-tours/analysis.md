@@ -69,9 +69,21 @@ The new range combines the strengths above and fills the gaps:
 
 The flight-inclusive price adds about £750, a mid-range economy fare. All prices are a proposed pricing model set against the market bands above, not real quotes.
 
+### Revision: simplified to three trips
+
+Feedback said eight packages was too many choices. The website now offers three trips, chosen by how much time a traveller has:
+
+| Trip | Days | Grade | Best months | Land price | With Heathrow flights |
+|---|---|---|---|---|---|
+| Hunza Highlights | 9 | Easy | Apr, Jun to Oct | £1,795 | £2,545 |
+| Best of Gilgit-Baltistan (Hunza, Skardu, Shigar, Khaplu, Deosai) | 14 | Easy to moderate | Jun to Oct | £2,895 | £3,645 |
+| K2 Base Camp Trek | 22 | Strenuous | Jun to Aug | £3,195 | £3,945 |
+
+Any of the three can also run privately on the traveller's own dates. Blossom and autumn are now described as seasons rather than sold as separate trips.
+
 ## Stage 3: website
 
-The concept website is in `gb-tours/index.html`. It covers the packages, a filter by month, style and length, a seasons calendar, a price estimator with an enquiry form, travel essentials (visa, FCDO advice, altitude, insurance) and FAQs.
+The concept website is in `gb-tours/index.html`. It has the three trips with photographs (Wikimedia Commons, CC BY-SA 4.0, credited in the footer), a when-to-go section, a four-choice price tool with an enquiry form, travel essentials and FAQs.
 
 ## Sources
 
