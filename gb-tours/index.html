@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -36,6 +36,8 @@ nav.top{position:sticky;top:0;z-index:20;background:var(--lapis);color:#fff;disp
 nav.top .links{display:flex;flex-wrap:wrap;gap:4px 20px}
 nav.top .links a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 0}
 nav.top .links a:hover{text-decoration:underline}
+.cur{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600}
+.cur select{min-height:40px;width:auto;padding:6px 10px;background:#fff;color:#132433;border:0}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 22px;border-radius:999px;border:2px solid transparent;font:800 15px Mulish,sans-serif;text-decoration:none;cursor:pointer}
 .btn.pri{background:var(--apricot);color:#1d1006}.btn.pri:hover{filter:brightness(1.07)}
 .btn.ghost{border-color:currentColor;background:transparent;color:inherit}
@@ -130,14 +132,15 @@ footer b{color:#fff;display:block;margin-bottom:4px}
 <nav class="top" aria-label="Main">
   <a class="brand" href="#top">Apricot Road</a>
   <div class="links"><a href="#trips">Trips</a><a href="#when">When to go</a><a href="#plan">Price a trip</a><a href="#faq">FAQ</a></div>
+  <label class="cur" for="cur"><span>Currency</span><select id="cur" aria-label="Currency"><option value="USD">US$ USD</option><option value="GBP">£ GBP</option><option value="EUR">€ EUR</option><option value="AUD">A$ AUD</option><option value="CAD">C$ CAD</option></select></label>
 </nav>
 
 <header class="hero" id="top">
   <img src="img/hero.jpg" alt="Rakaposhi's snow-covered peak above the autumn poplars of the Hunza valley">
   <span class="credit">Rakaposhi from Hunza</span>
   <div class="copy">
-    <h1>Hunza, Skardu and K2, from the UK</h1>
-    <p>Three small-group journeys through Gilgit-Baltistan, with flights from Heathrow and Manchester included if you want them.</p>
+    <h1>Hunza, Skardu and K2, in small groups</h1>
+    <p>Three journeys through Gilgit-Baltistan, each starting and ending in Islamabad. Travellers join from every continent.</p>
     <div class="row">
       <a class="btn pri" href="#trips">Choose your trip</a>
       <div class="facts"><span>Groups of 10 or fewer</span><span>Flight north included</span><span>Palace and fort hotels</span></div>
@@ -148,7 +151,7 @@ footer b{color:#fff;display:block;margin-bottom:4px}
 <main>
 <section class="band" id="trips"><div class="wrap">
   <h2>Three trips. Pick by how long you have.</h2>
-  <p class="lede">Each trip is the best version of what UK operators sell, at one clear price with or without flights.</p>
+  <p class="lede">Each trip brings together the best of what the leading operators sell, at one clear price from Islamabad and back.</p>
   <div class="trips" id="tripList"></div>
   <p class="private"><b>Want your own dates?</b> Any trip can run privately for 2 or more people. Ask in the form below.</p>
 </div></section>
@@ -171,9 +174,9 @@ footer b{color:#fff;display:block;margin-bottom:4px}
   <div>
     <h2>Why travel with us</h2>
     <div class="points">
-      <div><h3>One clear price</h3><p>Every trip has a price with UK flights and one without, so you see the full cost before you enquire.</p></div>
+      <div><h3>One clear price</h3><p>Everything from arrival in Islamabad to departure is included, and shown in your own currency.</p></div>
       <div><h3>Fly over the long road</h3><p>The flight from Islamabad to Skardu or Gilgit is included, which saves up to two days of driving.</p></div>
-      <div><h3>Small groups</h3><p>Ten people at most, so everyone fits in two jeeps and at one family's table.</p></div>
+      <div><h3>Small, mixed groups</h3><p>Ten people at most, from many countries, so everyone fits in two jeeps and at one family's table.</p></div>
       <div><h3>Stay somewhere special</h3><p>Restored forts and palaces at Shigar and Khaplu, and Karimabad rooms that look out on Rakaposhi.</p></div>
     </div>
   </div>
@@ -181,11 +184,10 @@ footer b{color:#fff;display:block;margin-bottom:4px}
 
 <section class="band plan-band" id="plan"><div class="wrap">
   <h2>Price your trip</h2>
-  <p class="lede">Four quick choices. Then send us your dates.</p>
+  <p class="lede">Three quick choices. Then tell us where you're flying from and we'll help with flights.</p>
   <div class="plan">
     <form class="panel" id="enq" novalidate>
       <div class="q"><div>Trip</div><div class="seg" id="sTrip"></div></div>
-      <div class="q"><div>Flights</div><div class="seg" id="sAir"></div></div>
       <div class="q" style="display:flex;flex-wrap:wrap;gap:18px 32px">
         <div><div style="font-weight:800;font-size:15px;margin-bottom:8px">Travellers</div><div class="step"><button type="button" id="minus" aria-label="Fewer travellers">−</button><output id="pax">2</output><button type="button" id="plus" aria-label="More travellers">+</button></div></div>
         <div style="flex:1"><div style="font-weight:800;font-size:15px;margin-bottom:8px">Rooms</div><div class="seg" id="sRoom"></div></div>
@@ -193,7 +195,8 @@ footer b{color:#fff;display:block;margin-bottom:4px}
       <div class="fields">
         <label for="fName">Your name<input id="fName" autocomplete="name"></label>
         <label for="fMail">Email<input id="fMail" type="email" autocomplete="email"></label>
-        <label class="full" for="fWhen">When would you like to go?<select id="fWhen"><option>Flexible</option><option>April 2027</option><option>May 2027</option><option>June 2027</option><option>July 2027</option><option>August 2027</option><option>September 2027</option><option>October 2027</option><option>Private trip, my own dates</option></select></label>
+        <label for="fFrom">Flying from (city or country)<input id="fFrom" autocomplete="country-name" placeholder="e.g. Toronto, Dubai, Sydney"></label>
+        <label for="fWhen">When would you like to go?<select id="fWhen"><option>Flexible</option><option>April 2027</option><option>May 2027</option><option>June 2027</option><option>July 2027</option><option>August 2027</option><option>September 2027</option><option>October 2027</option><option>Private trip, my own dates</option></select></label>
         <label class="full" for="fMsg">Anything we should know? (optional)<textarea id="fMsg"></textarea></label>
       </div>
       <p class="err" id="err" role="alert"></p>
@@ -205,7 +208,7 @@ footer b{color:#fff;display:block;margin-bottom:4px}
       <div class="big" id="tot">£0</div>
       <div id="pp" style="color:var(--soft)"></div>
       <table id="lines"></table>
-      <p style="font-size:14px;color:var(--soft)">Includes guiding, transport, the flight north, hotels, most meals and permits. Excludes visa, insurance and tips.</p>
+      <p style="font-size:14px;color:var(--soft)">Islamabad to Islamabad. Includes guiding, transport, the flight north, hotels, most meals and permits. Excludes international flights, visa, insurance and tips. Prices are set in US dollars; other currencies are approximate.</p>
     </aside>
   </div>
 </div></section>
@@ -214,14 +217,15 @@ footer b{color:#fff;display:block;margin-bottom:4px}
   <div>
     <h2>Before you go</h2>
     <div class="ess">
-      <div><h3>Visa</h3><p>British passport holders need a visa or online entry approval for Pakistan. Apply on Pakistan's official visa portal a few weeks ahead. We send the letters you'll need.</p></div>
-      <div><h3>Travel advice</h3><p>The FCDO advises against travel to some parts of Pakistan, including stretches of the Karakoram Highway south of Gilgit. We fly north to avoid them. Check gov.uk/foreign-travel-advice/pakistan before you book.</p></div>
+      <div><h3>Visa</h3><p>Most visitors apply online through Pakistan's official visa portal a few weeks ahead; rules differ by nationality. We send the invitation letter and itinerary you'll need.</p></div>
+      <div><h3>Getting there</h3><p>Fly to Islamabad via Istanbul, Doha, Dubai, Abu Dhabi or Bangkok. We meet every arrival and can book your international flights on request.</p></div>
+      <div><h3>Travel advice</h3><p>Some governments advise against parts of Pakistan, including stretches of the Karakoram Highway south of Gilgit. We fly north to avoid them. Check your own government's advice before you book.</p></div>
       <div><h3>Insurance</h3><p>Required on every trip. It must cover your highest altitude and helicopter evacuation.</p></div>
     </div>
   </div>
   <div class="faq">
     <h2>Questions</h2>
-    <details><summary>Is it safe?</summary><p>Hunza and Baltistan are known for their hospitality and see many visitors each year. Our routes follow current FCDO advice, and you have a 24-hour UK contact while you travel.</p></details>
+    <details><summary>Is it safe?</summary><p>Hunza and Baltistan are known for their hospitality and see many visitors each year. Our routes follow current government travel advice, and you have a 24-hour emergency contact while you travel.</p></details>
     <details><summary>What if the mountain flight is cancelled?</summary><p>Flights to Skardu and Gilgit wait for clear weather. Each itinerary has spare time, and in summer we drive the Babusar Pass instead, at our cost.</p></details>
     <details><summary>How fit do I need to be?</summary><p>Hunza Highlights and Best of Gilgit-Baltistan have walks of up to 3 hours. K2 Base Camp means 6 to 8 hours a day on glacier for two weeks and needs trekking experience.</p></details>
     <details><summary>Can I travel solo?</summary><p>Yes. Share a room with another guest at no extra cost, or choose your own room in the price tool.</p></details>
@@ -233,55 +237,55 @@ footer b{color:#fff;display:block;margin-bottom:4px}
 <footer class="band"><div class="wrap">
   <div class="cols">
     <div><b>Apricot Road Journeys</b>Small-group travel in Gilgit-Baltistan, Pakistan.</div>
-    <div><b>Talk to us</b>Phone 0161 496 0718<br>hello@apricotroad.example</div>
+    <div><b>Talk to us</b>Phone or WhatsApp +44 161 496 0718<br>hello@apricotroad.example<br>Replies within one working day, in any time zone</div>
     <div><b>Plan</b><a href="#trips">The three trips</a><br><a href="#plan">Price a trip</a></div>
   </div>
-  <p class="note">This is a concept website. The company, contact details, prices and itineraries are samples based on a December 2026 review of UK operators' Gilgit-Baltistan trips. Nothing here is a live offer.<br>
+  <p class="note">This is a concept website. The company, contact details, prices and itineraries are samples based on a December 2026 review of tour operators' Gilgit-Baltistan trips. Nothing here is a live offer.<br>
   Photos from Wikimedia Commons, licensed CC BY-SA 4.0: Rakaposhi from Hunza by Wasif Mehmood Arain; Passu Cones by Musab243; Deosai Plains by Syed Muhammad Zain; K2 from Concordia by Sallahuddin shah; Autumn in Hunza Valley by Ghezwan274; Shigar Fort by Furqanlw. Resized from the originals.</p>
 </div></footer>
 
 <script>
 {
 const T=[
-{id:'hunza',name:'Hunza Highlights',img:'img/hunza.jpg',alt:'The jagged Passu Cones above Upper Hunza',cap:'Passu Cones',days:9,grade:'Easy',best:'Apr, Jun–Oct',land:1795,single:380,
+{id:'hunza',name:'Hunza Highlights',img:'img/hunza.jpg',alt:'The jagged Passu Cones above Upper Hunza',cap:'Passu Cones',days:9,grade:'Easy',best:'Apr, Jun–Oct',land:2295,single:490,
  who:'For a first visit, or if you have a week and a half.',
  hi:['Baltit and Altit forts above Karimabad','Attabad Lake, the Passu Cones and Hussaini bridge','Khunjerab Pass on the China border (4,693 m)'],
  it:['Arrive Islamabad','Fly to Gilgit, then drive to Karimabad past the Rakaposhi viewpoint','Baltit Fort, Altit Fort and Ganish village','Attabad Lake, Hussaini bridge and Passu','Khunjerab Pass','Hopar Glacier in Nagar','Duikar sunrise and lunch with a Hunza family','Drive to Gilgit and fly to Islamabad','Fly home']},
-{id:'best',name:'Best of Gilgit-Baltistan',img:'img/baltistan.jpg',alt:'The wide Deosai plateau with a river and snowy peaks',cap:'Deosai Plateau',days:14,grade:'Easy to moderate',best:'Jun–Oct',land:2895,single:650,star:true,
+{id:'best',name:'Best of Gilgit-Baltistan',img:'img/baltistan.jpg',alt:'The wide Deosai plateau with a river and snowy peaks',cap:'Deosai Plateau',days:14,grade:'Easy to moderate',best:'Jun–Oct',land:3695,single:830,star:true,
  who:'Hunza and Baltistan in one trip. Our most popular.',
  hi:['Nights in Shigar Fort and Khaplu Palace','Deosai, the high plateau of wildflowers','Everything in Hunza Highlights, at a gentler pace'],
  it:['Arrive Islamabad','Fly to Skardu','Shigar Fort','Drive to Khaplu along the Shyok River','Khaplu Palace and the Hushe Valley','Deosai Plateau, back to Skardu','Drive the Indus gorge to Gilgit','Drive to Karimabad past Rakaposhi','Baltit and Altit forts','Hopar Glacier and Nagar','Attabad Lake and Passu','Khunjerab Pass','Drive to Gilgit and fly to Islamabad','Fly home']},
-{id:'k2',name:'K2 Base Camp Trek',img:'img/k2.jpg',alt:'K2 rising above the Baltoro glacier at Concordia',cap:'K2 from Concordia',days:22,grade:'Strenuous',best:'Jun–Aug',land:3195,single:540,
+{id:'k2',name:'K2 Base Camp Trek',img:'img/k2.jpg',alt:'K2 rising above the Baltoro glacier at Concordia',cap:'K2 from Concordia',days:22,grade:'Strenuous',best:'Jun–Aug',land:4095,single:690,
  who:'For experienced trekkers. The walk of a lifetime.',
  hi:['Concordia, where four 8,000 m peaks meet','A night at Broad Peak base camp, then on to K2 base camp','Rest and spare-weather days built in'],
  it:['Arrive Islamabad','Fly to Skardu','Kit check and permits','Jeep to Askole','Trek to Jhola','Trek to Paiju','Rest day at Paiju','Trek to Khoburtse','Trek to Urdukas','Trek to Goro II','Trek to Concordia (4,600 m)','Rest day at Concordia','To Broad Peak base camp','To K2 base camp (about 5,100 m) and back','Spare weather day','Back to Goro II','To Urdukas','To Paiju','To Askole','Jeep to Skardu','Fly to Islamabad','Fly home']}];
-const AIR=[{id:'none',n:'My own flights',p:0},{id:'lhr',n:'From Heathrow',p:750},{id:'man',n:'From Manchester',p:790}];
+const CUR={USD:{r:1,s:'US$',l:'en-US'},GBP:{r:.79,s:'£',l:'en-GB'},EUR:{r:.92,s:'€',l:'en-IE'},AUD:{r:1.52,s:'A$',l:'en-AU'},CAD:{r:1.38,s:'C$',l:'en-CA'}};
 const ROOM=[{id:'share',n:'Sharing'},{id:'own',n:'Own room each'}];
-const gbp=n=>'£'+Math.round(n).toLocaleString('en-GB');
+let cur='USD';try{const c=localStorage.getItem('ar-cur');if(CUR[c])cur=c}catch(e){}
+const money=n=>{const c=CUR[cur],v=cur==='USD'?n:Math.round(n*c.r/5)*5;return c.s+Math.round(v).toLocaleString(c.l)};
 const $=id=>document.getElementById(id);
-const st={trip:'best',air:'lhr',room:'share',pax:2};
+const st={trip:'best',room:'share',pax:2};
 
-$('tripList').innerHTML=T.map(t=>`<article class="trip${t.star?' star':''}">
+const drawTrips=()=>{$('tripList').innerHTML=T.map(t=>`<article class="trip${t.star?' star':''}">
   <figure><img src="${t.img}" alt="${t.alt}" loading="lazy">${t.star?'<span class="badge">Most popular</span>':''}<span class="figcap">${t.cap}</span></figure>
   <div class="body"><h3>${t.name}</h3><p class="who">${t.who}</p>
   <div class="facts3"><div><b>${t.days} days</b>Length</div><div><b>${t.grade}</b>Grade</div><div><b>${t.best}</b>Best</div></div>
   <ul>${t.hi.map(h=>`<li>${h}</li>`).join('')}</ul>
   <details><summary>Day by day</summary><ol>${t.it.map(d=>`<li>${d}</li>`).join('')}</ol></details>
-  <div class="price"><div><small>From, land only</small><strong>${gbp(t.land)}</strong></div><div style="text-align:right"><small>With Heathrow flights</small><b style="white-space:nowrap">${gbp(t.land+750)}</b></div></div>
-  <button class="btn ${t.star?'pri':'ghost'}" type="button" data-pick="${t.id}">Price this trip</button></div></article>`).join('');
+  <div class="price"><div><small>Per person, from</small><strong data-usd="${t.land}">${money(t.land)}</strong></div><div style="text-align:right"><small>Own room</small><b style="white-space:nowrap">+${money(t.single)}</b></div></div>
+  <button class="btn ${t.star?'pri':'ghost'}" type="button" data-pick="${t.id}">Price this trip</button></div></article>`).join('')};
 
 const seg=(el,items,key)=>{$(el).innerHTML=items.map(i=>`<button type="button" data-v="${i.id}" aria-pressed="${st[key]===i.id}">${i.n||i.name}</button>`).join('');
   $(el).onclick=e=>{const b=e.target.closest('button');if(!b)return;st[key]=b.dataset.v;sync()}};
 function sync(){
-  seg('sTrip',T,'trip');seg('sAir',AIR,'air');seg('sRoom',ROOM,'room');
+  seg('sTrip',T,'trip');seg('sRoom',ROOM,'room');
   $('pax').textContent=st.pax;
-  const t=T.find(x=>x.id===st.trip),a=AIR.find(x=>x.id===st.air);
+  const t=T.find(x=>x.id===st.trip);
   const rows=[[`${t.name} × ${st.pax}`,t.land*st.pax]];
-  if(a.p)rows.push([`Return flights from ${a.n.replace('From ','')} × ${st.pax}`,a.p*st.pax]);
   if(st.room==='own')rows.push([`Own room supplement × ${st.pax}`,t.single*st.pax]);
   const tot=rows.reduce((s,r)=>s+r[1],0);
-  $('tot').textContent=gbp(tot);$('pp').textContent=`${gbp(tot/st.pax)} per person`;
-  $('lines').innerHTML=rows.map(r=>`<tr><td>${r[0]}</td><td>${gbp(r[1])}</td></tr>`).join('');
+  $('tot').textContent=money(tot);$('pp').textContent=`${money(tot/st.pax)} per person`;
+  $('lines').innerHTML=rows.map(r=>`<tr><td>${r[0]}</td><td>${money(r[1])}</td></tr>`).join('');
   try{localStorage.setItem('ar-plan2',JSON.stringify(st))}catch(e){}
   return {t,rows,tot};
 }
@@ -294,11 +298,12 @@ $('enq').addEventListener('submit',e=>{
   e.preventDefault();const r=sync(),name=$('fName').value.trim(),mail=$('fMail').value.trim();
   if(!name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)){$('err').textContent='Please add your name and a valid email address.';return}
   $('err').textContent='';
-  $('sum').textContent=`Enquiry for Apricot Road Journeys\nName: ${name}\nEmail: ${mail}\nTrip: ${r.t.name}\nWhen: ${$('fWhen').value}\nTravellers: ${st.pax}, ${ROOM.find(x=>x.id===st.room).n.toLowerCase()}\n${r.rows.map(x=>`- ${x[0]}: ${gbp(x[1])}`).join('\n')}\nEstimated total: ${gbp(r.tot)}${$('fMsg').value.trim()?'\nNotes: '+$('fMsg').value.trim():''}`;
+  $('sum').textContent=`Enquiry for Apricot Road Journeys\nName: ${name}\nEmail: ${mail}\nTrip: ${r.t.name}\nFlying from: ${$('fFrom').value.trim()||'not given'}\nWhen: ${$('fWhen').value}\nTravellers: ${st.pax}, ${ROOM.find(x=>x.id===st.room).n.toLowerCase()}\n${r.rows.map(x=>`- ${x[0]}: ${money(x[1])}`).join('\n')}\nEstimated total: ${money(r.tot)} (Islamabad to Islamabad)${$('fMsg').value.trim()?'\nNotes: '+$('fMsg').value.trim():''}`;
   $('out').style.display='block';$('copied').textContent='This concept site does not send messages. Copy your enquiry to keep it.';
 });
 $('copy').onclick=()=>navigator.clipboard.writeText($('sum').textContent).then(()=>{$('copied').textContent='Copied.'},()=>{$('copied').textContent='Copy failed. Select the text above instead.'});
-sync();
+$('cur').value=cur;$('cur').onchange=e=>{cur=e.target.value;try{localStorage.setItem('ar-cur',cur)}catch(x){}drawTrips();sync()};
+drawTrips();sync();
 }
 </script>
 </body>

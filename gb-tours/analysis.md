@@ -100,3 +100,7 @@ The concept website is in `gb-tours/index.html`. It has the three trips with pho
 - https://www.jagged-globe.co.uk/trek/i/k2+base+camp+baltoro+trek.html
 - https://www.tourradar.com/o/hunza-venture-treks-and-tours
 - https://www.tripadvisor.com/Attraction_Review-g469409-d12664220-Reviews-Hunza_Explorers-Hunza_Gilgit_Baltistan.html
+
+### Revision: international audience
+
+The website is no longer UK-specific. Prices are set in US dollars per person, Islamabad to Islamabad: Hunza Highlights US$2,295, Best of Gilgit-Baltistan US$3,695, K2 Base Camp US$4,095. A switcher shows approximate prices in GBP, EUR, AUD and CAD. International flights are quoted separately from wherever the traveller lives. Visa and travel-advice text now applies to any nationality.
