@@ -71,6 +71,36 @@ details ol{margin:6px 0 0;padding-left:1.4em;font-size:15px}
 .price small{display:block;color:var(--soft);font-size:14px;white-space:nowrap}
 .private{margin-top:22px;font-size:16px}
 .nofly{margin:0;font-size:14px;color:var(--soft)}
+.link{background:none;border:0;padding:6px 0;min-height:44px;text-align:left;font:800 15px Mulish,sans-serif;color:var(--apricot-ink);cursor:pointer}
+.link:hover{text-decoration:underline}
+dialog{width:min(760px,calc(100% - 24px));max-height:calc(100% - 24px);padding:0;border:0;border-radius:20px;background:var(--bg);color:var(--ink);overflow:auto}
+dialog::backdrop{background:rgb(8 20 34/.7)}
+.dhead{position:relative;height:clamp(200px,34vw,300px);color:#fff}
+.dhead img{width:100%;height:100%;object-fit:cover}
+.dhead::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgb(8 20 34/.8))}
+.dcap{position:absolute;z-index:1;left:24px;right:24px;bottom:18px}
+.dcap p{margin:6px 0 0;font-weight:600}
+.x{position:absolute;z-index:2;right:12px;top:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgb(255 255 255/.92);color:#132433;font:400 28px/1 Mulish,sans-serif;cursor:pointer}
+.dbody{padding:22px 24px 26px}
+.dintro{font-size:17px;margin:0 0 18px}
+ol.days{list-style:none;margin:0;padding:0;counter-reset:d}
+ol.days li{position:relative;padding:0 0 18px 64px;counter-increment:d}
+ol.days li::before{content:"Day " counter(d);position:absolute;left:0;top:2px;font-weight:800;font-size:13px;color:var(--apricot-ink);white-space:nowrap}
+ol.days li::after{content:"";position:absolute;left:52px;top:8px;bottom:-4px;width:2px;background:var(--line)}
+ol.days li:last-child::after{display:none}
+ol.days h4{margin:0;font:800 17px/1.3 Mulish,sans-serif}
+ol.days p{margin:3px 0 0;font-size:15px}
+ol.days .stay{display:block;font-size:13px;color:var(--soft);margin-top:4px}
+.dfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px;border-top:1px solid var(--line);padding-top:16px;margin-top:6px}
+.dfoot small{display:block;color:var(--soft);font-size:14px}
+.dfoot strong{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:34px;color:var(--apricot-ink)}
+.moments{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 32px;margin-top:26px}
+.moments div{border-top:3px solid var(--apricot);padding-top:12px}
+.moments h3{font-size:21px;margin-bottom:4px}
+.moments p{font-size:15px}
+.moments span{display:block;font-size:13px;font-weight:800;color:var(--apricot-ink);margin-top:6px}
+@media(max-width:900px){.moments{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.moments{grid-template-columns:minmax(0,1fr)}ol.days li{padding-left:56px}ol.days li::after{left:46px}}
 .when{background:var(--ice)}
 .when .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .when figure{margin:0;border-radius:20px;overflow:hidden;position:relative}
@@ -157,6 +187,19 @@ footer b{color:#fff;display:block;margin-bottom:4px}
   <p class="private"><b>Want your own dates?</b> Any trip can run privately for 2 or more people. Ask in the form below.</p>
 </div></section>
 
+<section class="band" id="moments" style="padding-top:0"><div class="wrap">
+  <h2>Moments that stay with you</h2>
+  <p class="lede">A few of the days our travellers talk about long after they get home.</p>
+  <div class="moments">
+    <div><h3>A Buddha in the granite</h3><p>Outside Skardu, a Buddha carved about 1,200 years ago looks out over the valley, a reminder that this was once a Buddhist land.</p><span>Best of Gilgit-Baltistan · K2</span></div>
+    <div><h3>Lunch by Upper Kachura</h3><p>Fresh trout beside a deep, clear lake ringed by willows, after a morning at Shangrila's red-roofed resort.</p><span>Best of Gilgit-Baltistan</span></div>
+    <div><h3>Apricots in Nangsoq</h3><p>Walk the Indus to Skardu's organic village for a farm lunch, homemade jam and fruit dried on the rooftops.</p><span>Best of Gilgit-Baltistan</span></div>
+    <div><h3>Dunes under snow</h3><p>Sunset in the Katpana cold desert, where sand dunes run up against 6,000 m peaks.</p><span>Best of Gilgit-Baltistan</span></div>
+    <div><h3>Dawn at the Eagle's Nest</h3><p>Rakaposhi, Diran and Ladyfinger turn pink, one after another, above Hunza.</p><span>Hunza Highlights · Best of Gilgit-Baltistan</span></div>
+    <div><h3>Sleeping in a palace</h3><p>Carved cedar balconies, apricot orchards and silence at Shigar Fort and Khaplu Palace.</p><span>Best of Gilgit-Baltistan</span></div>
+  </div>
+</div></section>
+
 <section class="band when" id="when"><div class="wrap grid">
   <figure><img src="img/autumn.jpg" alt="Golden poplars and orange apricot trees in Hunza in autumn" loading="lazy"><span class="figcap">Hunza in late October</span></figure>
   <div>
@@ -236,6 +279,7 @@ footer b{color:#fff;display:block;margin-bottom:4px}
 </div></section>
 </main>
 
+<dialog id="dlg" aria-labelledby="dTitle"><div class="dhead"><img id="dImg" alt=""><button class="x" type="button" id="dClose" aria-label="Close">×</button><div class="dcap"><h2 id="dTitle"></h2><p id="dSub"></p></div></div><div class="dbody"><p id="dIntro" class="dintro"></p><ol class="days" id="dDays"></ol><div class="dfoot"><div><small>Per person, from</small><strong id="dPrice"></strong><p class="nofly">Islamabad to Islamabad. International flights not included.</p></div><button class="btn pri" type="button" id="dPick">Price this trip</button></div></div></dialog>
 <footer class="band"><div class="wrap">
   <div class="cols">
     <div><b>Apricot Road Journeys</b>Small-group travel in Gilgit-Baltistan, Pakistan.</div>
@@ -250,17 +294,65 @@ footer b{color:#fff;display:block;margin-bottom:4px}
 {
 const T=[
 {id:'hunza',name:'Hunza Highlights',img:'img/hunza.jpg',alt:'The jagged Passu Cones above Upper Hunza',cap:'Passu Cones',days:9,grade:'Easy',best:'Apr, Jun–Oct',land:2295,single:490,
- who:'For a first visit, or if you have a week and a half.',
- hi:['Baltit and Altit forts above Karimabad','Attabad Lake, the Passu Cones and Hussaini bridge','Khunjerab Pass on the China border (4,693 m)'],
- it:['Arrive Islamabad','Fly to Gilgit, then drive to Karimabad past the Rakaposhi viewpoint','Baltit Fort, Altit Fort and Ganish village','Attabad Lake, Hussaini bridge and Passu','Khunjerab Pass','Hopar Glacier in Nagar','Duikar sunrise and lunch with a Hunza family','Drive to Gilgit and fly to Islamabad','Fly home']},
-{id:'best',name:'Best of Gilgit-Baltistan',img:'img/baltistan.jpg',alt:'The wide Deosai plateau with a river and snowy peaks',cap:'Deosai Plateau',days:14,grade:'Easy to moderate',best:'Jun–Oct',land:3695,single:830,star:true,
- who:'Hunza and Baltistan in one trip. Our most popular.',
- hi:['Nights in Shigar Fort and Khaplu Palace','Deosai, the high plateau of wildflowers','Everything in Hunza Highlights, at a gentler pace'],
- it:['Arrive Islamabad','Fly to Skardu','Shigar Fort','Drive to Khaplu along the Shyok River','Khaplu Palace and the Hushe Valley','Deosai Plateau, back to Skardu','Drive the Indus gorge to Gilgit','Drive to Karimabad past Rakaposhi','Baltit and Altit forts','Hopar Glacier and Nagar','Attabad Lake and Passu','Khunjerab Pass','Drive to Gilgit and fly to Islamabad','Fly home']},
+ who:'Old Silk Road forts, a turquoise lake and sunrise on a ring of 7,000 m peaks.',
+ intro:'Hunza is the valley people fall for first. In nine unhurried days you sleep under Rakaposhi, eat apricot cake in a village café, cross a bridge that sways over the Hunza River and stand at the highest paved border crossing in the world.',
+ hi:['Sunrise from the Eagle\'s Nest as Rakaposhi, Diran and Ladyfinger turn pink','A boat across Attabad Lake, then the swaying Hussaini bridge','Khunjerab Pass, 4,693 m, on the border with China','Cooking with a Hunza family: walnut bread, apricot soup and chapshuro'],
+ it:[
+ ['Arrive in Islamabad','Met at the airport and taken to your hotel. At dusk, visit the Faisal Mosque as its lights come on, then a welcome dinner of Pakistani food.','Islamabad'],
+ ['Fly to Gilgit, drive to Hunza','On clear days the flight passes Nanga Parbat close enough to see its glaciers. Drive the Karakoram Highway north and stop for chai at the Rakaposhi viewpoint, beneath 7,788 m of ice.','Karimabad, in a room facing Rakaposhi'],
+ ['Baltit and Altit forts','Explore Baltit Fort, home of Hunza\'s rulers for 700 years, and the older Altit Fort with its royal garden above the river. Lunch at a women-run café, then walk the lanes of Ganish, one of the oldest settlements on the Silk Road.','Karimabad'],
+ ['Attabad Lake and the Passu Cones','Cross the vivid blue Attabad Lake, formed by a landslide in 2010. Visit a carpet-weaving centre in Gulmit, step out onto the Hussaini suspension bridge and watch the sun set on the needle-sharp Passu Cones.','Passu'],
+ ['Khunjerab Pass','Drive through Khunjerab National Park, watching for yaks, marmots and ibex, to the pass on the Chinese border at 4,693 m. Picnic in the snow in midsummer, then return to Passu and walk to Borith Lake if you\'d like.','Passu'],
+ ['Nagar and Hopar Glacier','Cross to the Nagar side of the valley and climb to the Hopar viewpoint, where a grey river of ice cracks and groans below you. Tea with a family in a Nagar village on the way back.','Karimabad'],
+ ['Eagle\'s Nest and a family kitchen','Rise early for sunrise at Duikar, the Eagle\'s Nest, as a ring of 7,000 m peaks lights up. Walk the old irrigation channel above Karimabad, then cook and eat dinner with a Hunza family.','Karimabad'],
+ ['Fly back to Islamabad','Drive to Gilgit for the flight south. Free afternoon, then a farewell dinner together.','Islamabad'],
+ ['Depart','Transfer to Islamabad airport for your flight home.','']]},
+{id:'best',name:'Best of Gilgit-Baltistan',img:'img/baltistan.jpg',alt:'The wide Deosai plateau with a river and snowy peaks',cap:'Deosai Plateau',days:14,grade:'Easy to moderate',best:'Jun–Sep',land:3695,single:830,star:true,
+ who:'An ancient carved Buddha, Shangrila\'s lakes, an organic village, palace stays and Hunza.',
+ intro:'Two worlds in one journey. In Baltistan you find a Buddha carved into granite 1,200 years ago, sand dunes under snow peaks, an organic village beside the Indus and nights in a restored fort and a palace. Then you cross to Hunza for its forts, lakes and the Eagle\'s Nest sunrise.',
+ hi:['The 8th-century Manthal Buddha Rock and sunset on the Katpana desert dunes','Shangrila Resort and a trout lunch beside Upper Kachura Lake','Nangsoq, Skardu\'s organic village, among apricot orchards beside the Indus','Nights in the 17th-century Shigar Fort and Khaplu Palace','Deosai, the "Land of Giants", home to Himalayan brown bears'],
+ it:[
+ ['Arrive in Islamabad','Met at the airport and taken to your hotel for a welcome dinner and trip briefing.','Islamabad'],
+ ['Fly to Skardu: the Buddha and the desert','One of Asia\'s great flights, along the Indus between the Himalaya and the Karakoram. In the afternoon, see the Manthal Buddha Rock, a large Buddha surrounded by smaller figures, carved into granite in about the 8th century. Sunset on the Katpana cold desert, where sand dunes lie against snow peaks.','Skardu'],
+ ['Shangrila and Upper Kachura','Morning at Shangrila, the red-roofed resort around Lower Kachura Lake, with coffee in the café built inside an old aircraft. Jeep up to Upper Kachura, a deep, clear lake in orchards and willows, for a lunch of fresh trout by the water.','Skardu'],
+ ['Kharpocho Fort and the organic village','Climb to Kharpocho, the "king of forts", for a view over the Indus and the town. Walk down along the river to Nangsoq, Skardu\'s organic village, for a farm lunch, apricot jam and dried fruit. In the afternoon, drive into the Shigar Valley.','Shigar Fort, a restored 17th-century palace'],
+ ['Shigar Valley','Wander the old village and the carved wooden Amburiq Mosque, said to be more than 600 years old. Then visit Blind Lake and the Sarfaranga cold desert, with K2 country rising to the north.','Shigar Fort'],
+ ['To Khaplu Palace','Follow the Shyok River east to Khaplu. Explore the palace of the Yabgo rulers and the Chaqchan Mosque, then walk up to the Thoqsi Khar viewpoint at golden hour.','Khaplu Palace'],
+ ['Hushe Valley','Drive up the Hushe Valley towards Masherbrum (7,821 m). Walk among stone villages and barley fields, with a picnic below the glaciers.','Khaplu Palace'],
+ ['Deosai, the Land of Giants','Climb past Satpara Lake onto Deosai, one of the highest plateaus on Earth, at about 4,100 m. In summer it is a sea of wildflowers, with marmots, golden eagles and, if you\'re lucky, a Himalayan brown bear. Picnic at Sheosar Lake, with Nanga Parbat on the skyline.','Skardu'],
+ ['The Indus gorge to Gilgit','Drive the dramatic Indus gorge. Stop where the Himalaya, Karakoram and Hindu Kush ranges meet, the only place on Earth where three great ranges join.','Gilgit'],
+ ['Rakaposhi and Altit','North on the Karakoram Highway, with chai at the Rakaposhi viewpoint. In the afternoon, visit Altit Fort and its royal garden above the river.','Karimabad, in a room facing Rakaposhi'],
+ ['Baltit Fort and the Eagle\'s Nest','Baltit Fort and the old lanes of Ganish, lunch in a women-run café, then sunset from the Eagle\'s Nest as Rakaposhi turns pink.','Karimabad'],
+ ['Attabad Lake and the Passu Cones','A boat across turquoise Attabad Lake, the swaying Hussaini bridge and the Passu Cones in late light.','Karimabad'],
+ ['Fly back to Islamabad','Drive to Gilgit for the flight south, then a farewell dinner together.','Islamabad'],
+ ['Depart','Transfer to Islamabad airport for your flight home.','']]},
 {id:'k2',name:'K2 Base Camp Trek',img:'img/k2.jpg',alt:'K2 rising above the Baltoro glacier at Concordia',cap:'K2 from Concordia',days:22,grade:'Strenuous',best:'Jun–Aug',land:4095,single:690,
- who:'For experienced trekkers. The walk of a lifetime.',
- hi:['Concordia, where four 8,000 m peaks meet','A night at Broad Peak base camp, then on to K2 base camp','Rest and spare-weather days built in'],
- it:['Arrive Islamabad','Fly to Skardu','Kit check and permits','Jeep to Askole','Trek to Jhola','Trek to Paiju','Rest day at Paiju','Trek to Khoburtse','Trek to Urdukas','Trek to Goro II','Trek to Concordia (4,600 m)','Rest day at Concordia','To Broad Peak base camp','To K2 base camp (about 5,100 m) and back','Spare weather day','Back to Goro II','To Urdukas','To Paiju','To Askole','Jeep to Skardu','Fly to Islamabad','Fly home']}];
+ who:'Up the Baltoro Glacier to Concordia and the foot of the world\'s second-highest mountain.',
+ intro:'No other trek on Earth puts you among so many great peaks. Day by day the Baltoro Glacier carries you past the granite Trango Towers and Masherbrum to Concordia, where K2, Broad Peak and the Gasherbrums stand around you. Expert guides, a cook and porters from Baltistan look after you all the way.',
+ hi:['Concordia, where four 8,000 m peaks rise around one glacier junction','A night at Broad Peak base camp, then on to the foot of K2','The Trango Towers, the tallest rock walls on Earth','A day in Skardu first, with Shangrila and the Buddha Rock'],
+ it:[
+ ['Arrive in Islamabad','Met at the airport. Kit and fitness briefing with your trek leader.','Islamabad'],
+ ['Fly to Skardu','Fly along the Indus to Skardu, weather permitting. If the flight is cancelled, we drive the scenic route instead.','Skardu'],
+ ['Skardu: permits, Shangrila and the Buddha Rock','Final kit check and permits, then an easy afternoon at Shangrila\'s lake and the 8th-century Manthal Buddha Rock.','Skardu'],
+ ['Jeep to Askole (3,000 m)','A thrilling jeep ride up the Shigar and Braldu gorges to the last village.','Camp'],
+ ['Trek to Jhola (3,200 m)','Your first trekking day, crossing the Dumordo River by bridge.','Camp'],
+ ['Trek to Paiju (3,450 m)','First views of the Baltoro Glacier snout and the Cathedral Towers.','Camp'],
+ ['Rest day at Paiju','Acclimatise. The porters often celebrate with music and dancing.','Camp'],
+ ['Onto the Baltoro: Khoburtse (3,800 m)','Step onto the glacier as the Trango Towers come into view.','Camp'],
+ ['Urdukas (4,000 m)','Camp on grassy terraces facing Great Trango and Uli Biaho.','Camp'],
+ ['Goro II (4,300 m)','Walk up the glacier between Masherbrum and the shining face of Gasherbrum IV.','Camp'],
+ ['Concordia (4,600 m)','The "throne room of the mountain gods": K2, Broad Peak, Gasherbrum IV and Mitre Peak all around you.','Camp'],
+ ['Rest day at Concordia','Watch dawn light hit the summit of K2.','Camp'],
+ ['Broad Peak base camp (4,800 m)','Walk towards K2 and camp among the expedition sites.','Camp'],
+ ['K2 base camp (about 5,100 m)','Reach the foot of K2 and visit the Gilkey Memorial before returning to camp.','Camp'],
+ ['Spare weather day','Kept in reserve for bad weather.','Camp'],
+ ['Back to Goro II','Begin the walk back down the Baltoro.','Camp'],
+ ['To Urdukas','Continue down the glacier.','Camp'],
+ ['To Paiju','Off the glacier and back to Paiju.','Camp'],
+ ['To Askole','A long last day of walking, then a farewell evening with the porter team.','Camp'],
+ ['Jeep to Skardu','Back to Skardu for a hot shower and a celebration dinner.','Skardu'],
+ ['Fly to Islamabad','Fly south to Islamabad, weather permitting.','Islamabad'],
+ ['Depart','Transfer to Islamabad airport for your flight home.','']]}];
 const CUR={USD:{r:1,s:'US$',l:'en-US'},GBP:{r:.79,s:'£',l:'en-GB'},EUR:{r:.92,s:'€',l:'en-IE'},AUD:{r:1.52,s:'A$',l:'en-AU'},CAD:{r:1.38,s:'C$',l:'en-CA'}};
 const ROOM=[{id:'share',n:'Sharing'},{id:'own',n:'Own room each'}];
 let cur='USD';try{const c=localStorage.getItem('ar-cur');if(CUR[c])cur=c}catch(e){}
@@ -273,7 +365,7 @@ const drawTrips=()=>{$('tripList').innerHTML=T.map(t=>`<article class="trip${t.s
   <div class="body"><h3>${t.name}</h3><p class="who">${t.who}</p>
   <div class="facts3"><div><b>${t.days} days</b>Length</div><div><b>${t.grade}</b>Grade</div><div><b>${t.best}</b>Best</div></div>
   <ul>${t.hi.map(h=>`<li>${h}</li>`).join('')}</ul>
-  <details><summary>Day by day</summary><ol>${t.it.map(d=>`<li>${d}</li>`).join('')}</ol></details>
+  <button class="link" type="button" data-open="${t.id}">See all ${t.days} days →</button>
   <div class="price"><div><small>Per person, from</small><strong data-usd="${t.land}">${money(t.land)}</strong></div><div style="text-align:right"><small>Own room</small><b style="white-space:nowrap">+${money(t.single)}</b></div></div>
   <p class="nofly">Islamabad to Islamabad. International flights not included.</p>
   <button class="btn ${t.star?'pri':'ghost'}" type="button" data-pick="${t.id}">Price this trip</button></div></article>`).join('')};
@@ -296,7 +388,7 @@ try{Object.assign(st,JSON.parse(localStorage.getItem('ar-plan2')||'{}'))}catch(e
 if(!T.some(t=>t.id===st.trip))st.trip='best';
 $('minus').onclick=()=>{st.pax=Math.max(1,st.pax-1);sync()};
 $('plus').onclick=()=>{st.pax=Math.min(10,st.pax+1);sync()};
-$('tripList').addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(!b)return;st.trip=b.dataset.pick;sync();$('plan').scrollIntoView()});
+$('tripList').addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){openTrip(o.dataset.open);return}const b=e.target.closest('[data-pick]');if(!b)return;st.trip=b.dataset.pick;sync();$('plan').scrollIntoView()});
 $('enq').addEventListener('submit',e=>{
   e.preventDefault();const r=sync(),name=$('fName').value.trim(),mail=$('fMail').value.trim();
   if(!name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)){$('err').textContent='Please add your name and a valid email address.';return}
@@ -305,6 +397,17 @@ $('enq').addEventListener('submit',e=>{
   $('out').style.display='block';$('copied').textContent='This concept site does not send messages. Copy your enquiry to keep it.';
 });
 $('copy').onclick=()=>navigator.clipboard.writeText($('sum').textContent).then(()=>{$('copied').textContent='Copied.'},()=>{$('copied').textContent='Copy failed. Select the text above instead.'});
+const esc=x=>String(x).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let openId='';
+function openTrip(id){const t=T.find(x=>x.id===id);openId=id;
+  $('dImg').src=t.img;$('dTitle').textContent=t.name;$('dSub').textContent=`${t.days} days · ${t.grade} · Best ${t.best}`;$('dIntro').textContent=t.intro;
+  $('dDays').innerHTML=t.it.map(d=>`<li><h4>${esc(d[0])}</h4><p>${esc(d[1])}</p>${d[2]?`<span class="stay">Overnight: ${esc(d[2])}</span>`:''}</li>`).join('');
+  $('dPrice').textContent=money(t.land);
+  const d=$('dlg');if(d.showModal){if(!d.open)d.showModal()}else d.setAttribute('open','');d.scrollTop=0}
+const closeDlg=()=>{const d=$('dlg');d.close?d.close():d.removeAttribute('open')};
+$('dClose').onclick=closeDlg;
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))closeDlg()});
+$('dPick').onclick=()=>{st.trip=openId;sync();closeDlg();$('plan').scrollIntoView()};
 $('cur').value=cur;$('cur').onchange=e=>{cur=e.target.value;try{localStorage.setItem('ar-cur',cur)}catch(x){}drawTrips();sync()};
 drawTrips();sync();
 }

@@ -104,3 +104,7 @@ The concept website is in `gb-tours/index.html`. It has the three trips with pho
 ### Revision: international audience
 
 The website is no longer UK-specific. Prices are set in US dollars per person, Islamabad to Islamabad: Hunza Highlights US$2,295, Best of Gilgit-Baltistan US$3,695, K2 Base Camp US$4,095. A switcher shows approximate prices in GBP, EUR, AUD and CAD. International flights are quoted separately from wherever the traveller lives. Visa and travel-advice text now applies to any nationality.
+
+### Revision: richer itineraries
+
+Each trip now has a full day-by-day plan, with a title, description and overnight stop for every day, opened from its card. The Skardu days include the Manthal Buddha Rock, the Katpana cold desert, Shangrila at Lower Kachura, Upper Kachura Lake, Kharpocho Fort, Nangsoq organic village, Shigar Fort and the Amburiq Mosque, Khaplu Palace and Deosai. To fit these into 14 days, Best of Gilgit-Baltistan drops Khunjerab Pass and its best season narrows to June to September, the months Deosai is open. A new "Moments that stay with you" section highlights six of these experiences. Site details come from travel guides and blogs (for example Wikivoyage's Skardu page), so they should be confirmed with local partners before sale.
