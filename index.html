@@ -29,6 +29,14 @@
   .saved { color:var(--muted); font-size:13px; margin-left:10px; }
   .summary { background:#eef2f8; border:1px solid var(--line); border-radius:8px; padding:12px 14px; margin:14px 0; font-size:14px; }
   .summary h3 { margin:0 0 8px; border:0; padding:0; } .summary p { margin:4px 0; } .summary ul { margin:2px 0 6px 18px; padding:0; }
+  .files { margin:10px 0 0; }
+  .files input[type=file] { font:inherit; }
+  .filelist { list-style:none; margin:10px 0 0; padding:0; }
+  .filelist li { border:1px solid var(--line); border-radius:6px; padding:8px 10px; margin:6px 0; background:#fbfcfe; }
+  .filelist .nm { font-weight:bold; word-break:break-all; } .filelist .sz { color:var(--muted); font-size:13px; }
+  .filelist input[type=text] { margin-top:6px; }
+  .filelist button.rm { background:none; color:var(--err); border:0; padding:0 0 0 8px; font:inherit; text-decoration:underline; cursor:pointer; }
+  .upstat { font-size:13px; color:var(--muted); margin-top:6px; }
   .hp { position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden; }
 </style>
 </head>
@@ -41,6 +49,16 @@
   <div id="status" class="card">Loading your questions…</div>
   <form id="form" hidden novalidate>
     <div class="card" id="questions"></div>
+    <div class="card" id="filecard" hidden>
+      <h3 style="margin-top:0;border-top:0;padding-top:0">Documents and photographs (optional)</h3>
+      <div class="help">You can attach evidence to support your report: reports, case studies, attendance or monitoring records, publicity, certificates, photographs. Up to 10 files, each up to 10 MB. Accepted: PDF, Word, Excel, PowerPoint, CSV, text and image files.</div>
+      <div class="help"><strong>Please protect the people you support.</strong> Do not upload names, contact details, dates of birth, medical or case notes, or any other information that identifies an individual, unless that person has given written consent for it to be shared with The Seafarers' Charity. Remove or redact identifying details first, and only send photographs of people where you hold consent to share them.</div>
+      <div class="files">
+        <input type="file" id="fileinput" multiple>
+        <div class="upstat" id="upstat"></div>
+        <ul class="filelist" id="filelist"></ul>
+      </div>
+    </div>
     <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" id="website" tabindex="-1" autocomplete="off"></label></div>
     <div class="card">
       <button type="submit" id="send">Send report</button><span class="saved" id="saved"></span>
@@ -73,9 +91,12 @@ function readHash(h) {
 function api(kind, payload, cb) {
   if (onAppsScript) {
     var r = google.script.run.withSuccessHandler(cb).withFailureHandler(function () { cb({ ok: false, error: 'Could not reach the server. Please try again.' }); });
-    if (kind === 'questions') r.apiQuestions(payload.g, payload.k); else r.apiSubmit(payload);
+    if (kind === 'questions') r.apiQuestions(payload.g, payload.k);
+    else if (kind === 'upload') r.apiUpload(payload);
+    else r.apiSubmit(payload);
     return;
   }
+  if (kind === 'upload') payload.api = 'upload';
   var req = kind === 'questions'
     ? fetch(API_URL + '?api=questions&g=' + encodeURIComponent(payload.g) + '&k=' + encodeURIComponent(payload.k), { referrerPolicy: 'no-referrer' })
     : fetch(API_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload), referrerPolicy: 'no-referrer' });
@@ -127,11 +148,93 @@ function render(res) {
     } else return;
     q.appendChild(input); box.appendChild(q);
   });
+  document.getElementById('filecard').hidden = false;
+  document.getElementById('fileinput').addEventListener('change', chooseFiles);
   var form = document.getElementById('form');
   form.hidden = false;
   form.addEventListener('input', saveDraft);
   form.addEventListener('change', saveDraft);
   form.addEventListener('submit', send);
+}
+
+// --------------------------------------------------------------------- evidence files
+var MAX_FILES = 10, MAX_MB = 10;
+var OK_EXT = ['pdf','doc','docx','xls','xlsx','csv','ppt','pptx','txt','rtf','odt','ods',
+              'jpg','jpeg','png','gif','webp','heic','heif','tif','tiff'];
+var uploaded = [], uploading = false;
+
+function upMsg(text, bad) {
+  var s = document.getElementById('upstat');
+  s.textContent = text || '';
+  s.style.color = bad ? '#b3261e' : '#5b6475';
+}
+
+function drawFiles() {
+  var ul = document.getElementById('filelist');
+  ul.textContent = '';
+  uploaded.forEach(function (f, i) {
+    var li = el('li');
+    var head = el('div');
+    head.appendChild(el('span', { 'class': 'nm' }, f.name));
+    head.appendChild(el('span', { 'class': 'sz' }, '  ' + f.kb + ' KB'));
+    var rm = el('button', { type: 'button', 'class': 'rm' }, 'Remove');
+    rm.addEventListener('click', function () { uploaded.splice(i, 1); drawFiles(); upMsg(''); });
+    head.appendChild(rm);
+    li.appendChild(head);
+    var note = el('input', { type: 'text', maxlength: '500', placeholder: 'What does this file show? (optional)' });
+    note.value = f.note || '';
+    note.addEventListener('input', function () { f.note = note.value; });
+    li.appendChild(note);
+    ul.appendChild(li);
+  });
+}
+
+function extOf(name) { var m = /\.([A-Za-z0-9]{1,5})$/.exec(String(name || '')); return m ? m[1].toLowerCase() : ''; }
+
+function chooseFiles(ev) {
+  var picked = Array.prototype.slice.call(ev.target.files || []);
+  ev.target.value = '';
+  if (!picked.length || uploading) return;
+  var queue = [];
+  for (var i = 0; i < picked.length; i++) {
+    var f = picked[i];
+    if (uploaded.length + queue.length >= MAX_FILES) { upMsg('You can attach up to ' + MAX_FILES + ' files. Any extra files were not added.', true); break; }
+    if (OK_EXT.indexOf(extOf(f.name)) < 0) { upMsg(f.name + ': that file type cannot be accepted.', true); continue; }
+    if (f.size > MAX_MB * 1024 * 1024) { upMsg(f.name + ': larger than ' + MAX_MB + ' MB. Please send a smaller version or email it to the Impact team.', true); continue; }
+    queue.push(f);
+  }
+  if (queue.length) uploadNext(queue, 0);
+}
+
+function uploadNext(queue, i) {
+  if (i >= queue.length) { uploading = false; setBusy(false); upMsg(queue.length + (queue.length === 1 ? ' file attached.' : ' files attached.')); drawFiles(); return; }
+  uploading = true; setBusy(true);
+  var f = queue[i];
+  upMsg('Uploading ' + f.name + ' (' + (i + 1) + ' of ' + queue.length + ')…');
+  var reader = new FileReader();
+  reader.onerror = function () { uploading = false; setBusy(false); upMsg(f.name + ': the file could not be read.', true); };
+  reader.onload = function () {
+    var b64 = String(reader.result || '');
+    b64 = b64.slice(b64.indexOf(',') + 1);
+    api('upload', { g: params.g, k: params.k, name: f.name, mime: f.type || '', data: b64 }, function (res) {
+      if (res && res.ok) {
+        uploaded.push({ id: res.id, name: res.name, url: res.url, kb: res.kb, note: '' });
+        drawFiles();
+        uploadNext(queue, i + 1);
+      } else {
+        uploading = false; setBusy(false);
+        upMsg((res && res.error) || (f.name + ': the file was not uploaded. Please try again.'), true);
+        drawFiles();
+      }
+    });
+  };
+  reader.readAsDataURL(f);
+}
+
+function setBusy(on) {
+  var btn = document.getElementById('send');
+  btn.disabled = on;
+  btn.textContent = on ? 'Uploading files…' : 'Send report';
 }
 
 function collect() {
@@ -157,12 +260,16 @@ function send(ev) {
   var answers = collect(), missing = data.items.filter(function (it) { return it.required && !answers[it.id]; });
   var result = document.getElementById('result'); result.textContent = '';
   if (missing.length) { result.appendChild(el('div', { 'class': 'msg err' }, 'Please complete: ' + missing.map(function (m) { return m.title; }).join('; '))); return; }
+  if (uploading) { result.appendChild(el('div', { 'class': 'msg err' }, 'Please wait until your files have finished uploading.')); return; }
   var btn = document.getElementById('send'); btn.disabled = true; btn.textContent = 'Sending…';
-  api('submit', { g: params.g, k: params.k, answers: answers, website: document.getElementById('website').value }, function (res) {
+  var files = uploaded.map(function (f) { return { id: f.id, note: f.note || '' }; });
+  api('submit', { g: params.g, k: params.k, answers: answers, files: files, website: document.getElementById('website').value }, function (res) {
     btn.disabled = false; btn.textContent = 'Send report';
     if (res && res.ok) {
       try { localStorage.removeItem(draftKey); } catch (e) {}
-      result.appendChild(el('div', { 'class': 'msg ok' }, 'Thank you. Your report has reached the Impact team at The Seafarers\' Charity' + (res.id ? ' (reference ' + res.id + ')' : '') + '. If you need to send files, please email them quoting your grant number.'));
+      var n = uploaded.length;
+      result.appendChild(el('div', { 'class': 'msg ok' }, 'Thank you. Your report has reached the Impact team at The Seafarers\' Charity' + (res.id ? ' (reference ' + res.id + ')' : '') + (n ? ', with ' + n + (n === 1 ? ' file' : ' files') + ' attached' : '') + '. If you have anything further to send, please email it quoting your grant number.'));
+      document.getElementById('fileinput').disabled = true;
     } else {
       result.appendChild(el('div', { 'class': 'msg err' }, (res && res.error) || 'The report was not sent. Your answers are kept on this device; please try again.'));
     }
